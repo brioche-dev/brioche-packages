@@ -1,4 +1,3 @@
-// @brioche-packages skip-platform aarch64-linux
 import * as std from "std";
 import nodejs, { project as nodeProject } from "nodejs";
 
@@ -19,8 +18,9 @@ const appPath = "share/socialmediascraper-mcp";
 
 export default function socialMediaScraperMcp(): std.Recipe<std.Directory> {
   std.assert(
-    std.CURRENT_PLATFORM === "x86_64-linux",
-    "This packaging archive is verified only on Linux x86-64",
+    std.CURRENT_PLATFORM === "x86_64-linux" ||
+      std.CURRENT_PLATFORM === "aarch64-linux",
+    "This package targets native Linux x86-64 or ARM64",
   );
   const app = std
     .download({
@@ -39,7 +39,7 @@ export default function socialMediaScraperMcp(): std.Recipe<std.Directory> {
       "bin/socialmediascraper-mcp",
       {
         command: "node",
-        args: [{ relativePath: `${appPath}/launcher.cjs` }],
+        args: [{ relativePath: `${appPath}/src/cli.js` }],
         dependencies: [runtime],
         env: {
           LD_LIBRARY_PATH: {
