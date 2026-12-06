@@ -1,0 +1,100 @@
+import * as std from "std";
+import nodejs, { project as nodeProject } from "nodejs";
+
+export const project = {
+  name: "socialmediascraper_mcp",
+  version: "0.1.1",
+  repository: "https://github.com/shisan12323/proto-socialmediascraper-mcp",
+  extra: {
+    upstream: "https://github.com/aistudio12/socialmediascraper-mcp-node",
+    homepage: "https://socialmediascraper.org/",
+    archiveSha256:
+      "d3c9416421430b08efc1021b1fad5f8aa619a71c19704fde6d068b75203e9495",
+  },
+};
+
+const runtime = nodejs({ version: "22" });
+const appPath = "share/socialmediascraper-mcp";
+
+export default function socialMediaScraperMcp(): std.Recipe<std.Directory> {
+  std.assert(
+    std.CURRENT_PLATFORM === "x86_64-linux" ||
+      std.CURRENT_PLATFORM === "aarch64-linux",
+    "This package targets native Linux x86-64 or ARM64",
+  );
+  const app = std
+    .download({
+      url: `https://github.com/shisan12323/proto-socialmediascraper-mcp/releases/download/v${project.version}/socialmediascraper-mcp-${project.version}-proto-linux-x64.tar.gz`,
+      hash: std.sha256Hash(project.extra.archiveSha256),
+    })
+    .unarchive("tar", "gzip")
+    .peel();
+  return std
+    .addRunnable(
+      std.directory({
+        [appPath]: app,
+        "share/doc/socialmediascraper-mcp/README.md":
+          Brioche.includeFile("README.md"),
+      }),
+      "bin/socialmediascraper-mcp",
+      {
+        command: "node",
+        args: [{ relativePath: `${appPath}/src/cli.js` }],
+        dependencies: [runtime],
+        env: {
+          LD_LIBRARY_PATH: {
+            prepend: std.toolchain().get("lib"),
+            separator: ":",
+          },
+        },
+      },
+    )
+    .pipe((recipe) =>
+      std.withRunnableLink(recipe, "bin/socialmediascraper-mcp"),
+    );
+}
+
+export async function test(): Promise<std.Recipe<std.Directory>> {
+  const app = socialMediaScraperMcp();
+  const integrity = std.runBash`
+    node "$integrity_script" "$app_directory" | tee "$BRIOCHE_OUTPUT"
+  `
+    .dependencies(runtime)
+    .env({
+      integrity_script: Brioche.includeFile("integrity.cjs"),
+      app_directory: std.tpl`${app}/${appPath}`,
+    })
+    .toFile();
+  std.assert(
+    (await integrity.read()).includes(
+      "BUNDLE_INTEGRITY_OK sourceFiles=17 dependencies=8",
+    ),
+    "Original source, locks, and component licences must be intact",
+  );
+  const stdio = std.runBash`
+    node "$smoke_script" "$installed_command" | tee "$BRIOCHE_OUTPUT"
+  `
+    .dependencies(runtime)
+    .env({
+      smoke_script: Brioche.includeFile("smoke.cjs"),
+      installed_command: std.tpl`${app}/bin/socialmediascraper-mcp`,
+      SOCIALMEDIASCRAPER_API_KEY: "",
+      SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS: "false",
+      SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD: "0",
+    })
+    .toFile();
+  const result = await stdio.read();
+  std.assert(
+    result.includes("HOMEBREW_MCP_PREVIEW_OK checks=18"),
+    "Original 18 actual stdio assertions must pass",
+  );
+  std.assert(
+    result.includes(`node=${nodeProject.extra.otherVersions["22"]}`),
+    "Use the declared Brioche Node22 runtime",
+  );
+  return std.directory({ "integrity.txt": integrity, "stdio.txt": stdio });
+}
+
+export function liveUpdate(): std.Recipe<std.Directory> {
+  return std.liveUpdateFromGithubReleases({ project, includePrerelease: true });
+}
