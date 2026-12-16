@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-expand/1.0.127/download": {
+    "https://crates.io/api/v1/crates/cargo-expand/1.0.130/download": {
       "type": "sha256",
-      "value": "c72c8589dbf5399e67fd6dc66710490ea7ca2c2b898961131dbb7e42c0f3dd9c"
+      "value": "954647b4bc24eed7bc7fae15a7b4b5d814c189de1bddca709603ad075e373b46"
     }
   }
 }
