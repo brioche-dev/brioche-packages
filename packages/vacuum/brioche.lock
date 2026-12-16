@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/daveshanley/vacuum/@v/v0.41.0.info": {
+    "https://proxy.golang.org/github.com/daveshanley/vacuum/@v/v0.43.2.info": {
       "type": "sha256",
-      "value": "ecc3bd2555cfb2f9322f1fd3b30354422db887ffef4ee385a0f810bd23b0b109"
+      "value": "57c3cb0bdaae03a53f6143ab538177a28f5a6800c54dcce2a7c5afbe85f169ec"
     },
-    "https://proxy.golang.org/github.com/daveshanley/vacuum/@v/v0.41.0.zip": {
+    "https://proxy.golang.org/github.com/daveshanley/vacuum/@v/v0.43.2.zip": {
       "type": "sha256",
-      "value": "ae7fa90c6834abc2112ead822bddf2116b1997c79c0f4a49d58e4fe5dc0d655f"
+      "value": "835136d09944151620acd4b38776e345b9788f1e8528ce2f33b10bfa37ba67d5"
     }
   }
 }
