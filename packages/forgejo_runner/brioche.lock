@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/code.forgejo.org/forgejo/runner/v13/@v/v13.2.1.zip": {
+    "https://proxy.golang.org/code.forgejo.org/forgejo/runner/v13/@v/v13.3.0.zip": {
       "type": "sha256",
-      "value": "a3561ab48848aa13a8b1853f7ebdf77b7f728bda1fb1b53c6fd88a205434bd69"
+      "value": "4b50735f45b60850a66651aebedd1c49a9c9f2e02ae32adfa24376b5d34c3e5f"
     }
   }
 }
