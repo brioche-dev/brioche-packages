@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/mozilla/sccache.git": {
-      "v0.19.0": "965c01943a40c9df96264474bbe28ba98f2e1487"
+      "v0.21.0": "3d067ceb5b50bdfdc4a9f3151fea852965d8fe20"
     }
   }
 }
