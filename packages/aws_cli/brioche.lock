@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/aws/aws-cli": {
-      "2.39.0": "ad3e46f12070511294f8edf0cef254f56a83032c"
+      "2.44.1": "11e51128086d2bb175603b1bd8e002c6875deac5"
     }
   }
 }
