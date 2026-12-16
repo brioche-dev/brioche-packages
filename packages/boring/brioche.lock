@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/alebeck/boring/@v/v0.17.0.info": {
+    "https://proxy.golang.org/github.com/alebeck/boring/@v/v0.18.3.info": {
       "type": "sha256",
-      "value": "5a306742cd5a8617747e6b846b97eb28e4999a05652a4a68e8676750b1aaf566"
+      "value": "809f9eefbc7a54e2e9de4d914884ee22794af931bf1ab838b28746bb2a0b84b4"
     },
-    "https://proxy.golang.org/github.com/alebeck/boring/@v/v0.17.0.zip": {
+    "https://proxy.golang.org/github.com/alebeck/boring/@v/v0.18.3.zip": {
       "type": "sha256",
-      "value": "1f020329c2afc500bf6888f900aca5c2531be1fef6fcb329803c46c63680a6c9"
+      "value": "44142a6f39eb4e46a9bbf9be3f85d4dc717658a675c80ea085ba259ddf94d00f"
     }
   }
 }
