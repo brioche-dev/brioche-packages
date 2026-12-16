@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/coturn/coturn.git": {
-      "4.18.0": "23c6c1d32a3d2b21a56cee65d3203bcc4ea82d2b"
+      "4.19.2": "32d62f3be6180bd9e870e5d5bb4c047075b4627c"
     }
   }
 }
