@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/uutils/coreutils.git": {
-      "0.12.0": "dc1efd89948a9ca4c78c3a4b9a6ac891019a8c69"
+      "0.13.0": "07b76df463390fd56856725201ae52df5df0a063"
     }
   }
 }
