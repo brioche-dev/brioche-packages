@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/aliyun/aliyun-cli": {
-      "v3.5.3": "a8fd2899dac46ea8f6dde080f7a66ef58ac5f8b1"
+      "v3.6.6": "f95c840bba54f962c82157a75bdefe3c178c3d72"
     }
   }
 }
