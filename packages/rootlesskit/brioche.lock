@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/rootless-containers/rootlesskit/v3/@v/v3.3.0.zip": {
+    "https://proxy.golang.org/github.com/rootless-containers/rootlesskit/v3/@v/v3.4.0.zip": {
       "type": "sha256",
-      "value": "56d677b07e49933061d528841ccc109afec08e5e50b1e80615011dd215881e48"
+      "value": "824596a93fe6e47431dd34c11cb6e2da625adcad1aa1c62f3381546c5752f5f4"
     }
   }
 }
