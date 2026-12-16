@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-binstall/1.27.0/download": {
+    "https://crates.io/api/v1/crates/cargo-binstall/1.30.0/download": {
       "type": "sha256",
-      "value": "04cbcde5ac3d137b12a07820cb7fbad462f83d7ac6e255b95aaa9d6c49309134"
+      "value": "c22e5963e13dba6e01b18d249516dfd0799c1d49a4bf64850fce65fe3725b7b5"
     }
   }
 }
