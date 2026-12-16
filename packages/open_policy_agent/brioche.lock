@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/open-policy-agent/opa/@v/v1.22.4.info": {
+    "https://proxy.golang.org/github.com/open-policy-agent/opa/@v/v1.23.2.info": {
       "type": "sha256",
-      "value": "0df95004a461202e6e2d38dae6c1d0e6fe7abecfc753694a54828e3e249c1210"
+      "value": "cce2bd4288ec94f07f6a454eddd47454467a9123684bbbaba5f6dbd69b24dcf4"
     },
-    "https://proxy.golang.org/github.com/open-policy-agent/opa/@v/v1.22.4.zip": {
+    "https://proxy.golang.org/github.com/open-policy-agent/opa/@v/v1.23.2.zip": {
       "type": "sha256",
-      "value": "27b9423fb67b29665778fd366af83a9d1523bcf1eca2b118e29a1a69d2eb25f8"
+      "value": "18536dcea9df1f5b944d97be50851b79d81defaf7d09637bb1b49c8d5d57c005"
     }
   }
 }
