@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/helm/helm.git": {
-      "v4.3.1": "c0d08d0d6d9424d4a14febb5e8a3e51b0dd00dff"
+      "v4.3.3": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c"
     }
   }
 }
