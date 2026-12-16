@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/cilium/cilium-cli/@v/v0.20.1.zip": {
+    "https://proxy.golang.org/github.com/cilium/cilium-cli/@v/v0.20.3.zip": {
       "type": "sha256",
-      "value": "ae22715f63956d3c7e66b1235bf5649be291f11eef96b6354db76568ec4b3ddf"
+      "value": "555cf3f6b50945f7739de57bf25bf4c9b59579740fe5bb7069f43b45e2fd0a50"
     }
   }
 }
