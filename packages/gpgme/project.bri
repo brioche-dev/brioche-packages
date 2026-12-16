@@ -6,7 +6,7 @@ import libgpgError from "libgpg_error";
 
 export const project = {
   name: "gpgme",
-  version: "2.2.0",
+  version: "2.3.1",
   repository: "https://www.gnupg.org/",
 };
 
