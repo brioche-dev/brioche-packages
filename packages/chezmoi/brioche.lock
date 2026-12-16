@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/twpayne/chezmoi.git": {
-      "v2.74.1": "2f68f47e745f69f78c137f46d4abe29230b74aa1"
+      "v2.75.0": "2db10fbbe519c47a6dededc29389ab90549dc44f"
     }
   }
 }
