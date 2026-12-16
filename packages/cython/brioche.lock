@@ -5,9 +5,9 @@
       "type": "sha256",
       "value": "29b23c360f22f414dc7336bb39178cc7bcbf6021ed2733cde173f09dba19abb3"
     },
-    "https://files.pythonhosted.org/packages/source/c/cython/cython-3.3.0.tar.gz": {
+    "https://files.pythonhosted.org/packages/source/c/cython/cython-3.3.2.tar.gz": {
       "type": "sha256",
-      "value": "eed0d93fbca7087f143b42c34b05a825849bdf17f101572c2105acfa49aa88b8"
+      "value": "e789d9fd939b74fb8c572fc2b689e3b14bd141ba95243693a546064c8179a1d3"
     }
   }
 }
