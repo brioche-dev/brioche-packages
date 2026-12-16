@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.60.tar.xz": {
+    "https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.61.tar.xz": {
       "type": "sha256",
-      "value": "83e12c36a099a8a7019bf425e2c24af66eeb2ef5874251e694431a07d9805dae"
+      "value": "59698b8fdf3db2dae03bb492826168dd9073ff762ccc11e980306aabe97087aa"
     }
   }
 }
