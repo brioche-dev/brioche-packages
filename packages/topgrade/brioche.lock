@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/topgrade/17.11.0/download": {
+    "https://crates.io/api/v1/crates/topgrade/18.0.0/download": {
       "type": "sha256",
-      "value": "0449309462314b87d2d2c99cad1591bad3fa04c0e50c4b5af674c0cd89ff6c4e"
+      "value": "567dbde932c5718b376d9adc07b75c8f5b2a04503959ffafec1e02fac3d745fe"
     }
   }
 }
