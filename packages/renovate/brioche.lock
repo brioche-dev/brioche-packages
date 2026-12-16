@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/renovatebot/renovate.git": {
-      "44.93.0": "cbd9e92db767741bc30e9e9bf6ca3a32159e1aa2"
+      "45.38.0": "a461cd320bc25e7fabbeafb06e0914d388c5aef6"
     }
   }
 }
