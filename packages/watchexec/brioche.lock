@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/watchexec-cli/2.8.0/download": {
+    "https://crates.io/api/v1/crates/watchexec-cli/2.9.1/download": {
       "type": "sha256",
-      "value": "a9e73398f1d43104592c8b3aed966fac990773962dc3fd11939ba4cee1d23745"
+      "value": "32037113913144dbdd4a6903ea99c9f72f946cbf165a4c7d7c228bf5a4f37870"
     }
   }
 }
