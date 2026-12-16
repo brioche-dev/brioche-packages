@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/jumppad-labs/jumppad.git": {
-      "0.29.0": "194737df74c7a2b8de80a0b056eb53df3ffffee1"
+      "0.30.0": "299a1930998502ef084e5da7458942cd7e18e197"
     }
   }
 }
