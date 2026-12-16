@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/restic/restic/@v/v0.19.1.zip": {
+    "https://proxy.golang.org/github.com/restic/restic/@v/v0.20.0.zip": {
       "type": "sha256",
-      "value": "7d434c06bee279cc0378a23e91e369de8baef9addb64cf968b388ef4bb75ef34"
+      "value": "e1d46d2ef09e1b0957baa61f9ca5e87f1cf0955f603bfd39d1bda6636d2824d6"
     }
   }
 }
