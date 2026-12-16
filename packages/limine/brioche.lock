@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/limine-bootloader/limine/releases/download/v12.10.0/limine-12.10.0.tar.xz": {
+    "https://github.com/limine-bootloader/limine/releases/download/v12.11.3/limine-12.11.3.tar.xz": {
       "type": "sha256",
-      "value": "58ccb2bf39bdbda60cbbb2a2678c42e27a4424d6190a5f370e4e060bba20116b"
+      "value": "5e910a82d49cd5006d7ef4cefdeed4851d1bfb0d47429a637910399b12d852f3"
     }
   }
 }
