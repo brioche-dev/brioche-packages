@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/Vulkan-Loader": {
-      "vulkan-sdk-1.4.363.0": "fa218055ff4948b159f31d43f800c808a13d51df"
+      "vulkan-sdk-1.4.370.0": "664d675319b3b59671709f9af46563ac65a51e6b"
     }
   }
 }
