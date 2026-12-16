@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/vmware-tanzu/velero/@v/v1.18.2.info": {
+    "https://proxy.golang.org/github.com/vmware-tanzu/velero/@v/v1.19.0.info": {
       "type": "sha256",
-      "value": "f16e24d0fcb0728a3cafc8aedabcd76cfbff12446d2d5c3d5030b0c8540a8a25"
+      "value": "ceb8afb439b8805e3324ca9fdc21ee882b5672517e28bc82b2fd0c9670e7669f"
     },
-    "https://proxy.golang.org/github.com/vmware-tanzu/velero/@v/v1.18.2.zip": {
+    "https://proxy.golang.org/github.com/vmware-tanzu/velero/@v/v1.19.0.zip": {
       "type": "sha256",
-      "value": "1805116f51794774ecf3ba053affd08409504841bceff7393710110cffb55c11"
+      "value": "fa6ef12c426db1a8337f0e8f797a22d717b7d042733e0284044b8f93c9d63da0"
     }
   }
 }
