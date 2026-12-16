@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/JohnnyMorganz/luau-lsp": {
-      "1.70.1": "0382dc76ca9b73df3c8e7c9cd85a8dd493cbd0ae"
+      "1.71.0": "af698a2473a0c79217164dc9608a607538aa0d62"
     }
   }
 }
