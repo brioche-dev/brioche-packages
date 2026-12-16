@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/cloudflare/cloudflared": {
-      "2026.10.0": "18cdfe0a6fc7b72a0702d255a1f984e776ce0498"
+      "2026.12.0": "735442ba3f83806cb7e9c350d94b1b3904de1638"
     }
   }
 }
