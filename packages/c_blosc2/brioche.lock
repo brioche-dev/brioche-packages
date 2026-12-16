@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/Blosc/c-blosc2": {
-      "v3.6.2": "b9cf2730b33aa722ba274920e779b11f6f2bfa6a"
+      "v3.9.2": "97e5d2cbbccc3988559254e78150c8521fca66c6"
     }
   }
 }
