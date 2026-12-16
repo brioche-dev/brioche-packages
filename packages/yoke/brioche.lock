@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/yokecd/yoke/@v/v0.22.0.zip": {
+    "https://proxy.golang.org/github.com/yokecd/yoke/@v/v0.23.3.zip": {
       "type": "sha256",
-      "value": "760d871df90c568ac2062ac069481a11aeb706359795cfb32f3175609da486a1"
+      "value": "ff511b278ebb8ff20031ee42af6466d6d7358d2f025c6798e44db8cd5ef6eff3"
     }
   }
 }
