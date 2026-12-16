@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/LadybugDB/ladybug.git": {
-      "v0.22.3": "6a3e04a8f28474a258f68fe5030dfd88df26eff6"
+      "v0.23.1": "ea5848c65e85c5fc5c746154dafdfec2945fc266"
     }
   }
 }
