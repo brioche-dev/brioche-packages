@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/GrokImageCompression/grok/releases/download/v20.4.25/source-full.tar.gz": {
+    "https://github.com/GrokImageCompression/grok/releases/download/v22.0.0/source-full.tar.gz": {
       "type": "sha256",
-      "value": "50b73aa372436366691b3e67caf57ab7fc19543e6aa15eeea597f8a412d15567"
+      "value": "23591a038cc65d2c0f62f02c66b4cfff2817f15c70acf8123f8458a171a067a5"
     }
   }
 }
