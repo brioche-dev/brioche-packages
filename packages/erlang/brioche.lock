@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/erlang/otp/releases/download/OTP-29.0.3/otp_src_29.0.3.tar.gz": {
+    "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_src_29.1.3.tar.gz": {
       "type": "sha256",
-      "value": "f920c660b16794bcb7270d1cbf680f7747c719650bcd6ac449508a32c2a8972a"
+      "value": "44d8ee7f0964537ddb328fe2f6307d3338c3fdd1b2826938d490907771ba70d2"
     }
   }
 }
