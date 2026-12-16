@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/walles/moor/v2/@v/v2.19.7.zip": {
+    "https://proxy.golang.org/github.com/walles/moor/v2/@v/v2.19.9.zip": {
       "type": "sha256",
-      "value": "7edc9e26fe536fd08ecac39b2c56b22ca4404c1a61c8f4100a0348a8c724d517"
+      "value": "14d16f91cb5bd4ca13e557670b6ca5e2ae14f8bb3bccd14fea0d281b8b57c2f1"
     }
   }
 }
