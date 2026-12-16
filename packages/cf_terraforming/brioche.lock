@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/cloudflare/cf-terraforming/@v/v0.31.0.zip": {
+    "https://proxy.golang.org/github.com/cloudflare/cf-terraforming/@v/v0.33.0.zip": {
       "type": "sha256",
-      "value": "a7a015e60951aa954eda88e157a57dd77599d9d46a3868c397b6de34876851db"
+      "value": "71781eb557b37deabe1eb0eb34469221b3070ceed0b2b39cbef7976aabcddf46"
     }
   }
 }
