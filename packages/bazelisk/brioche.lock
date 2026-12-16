@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/bazelbuild/bazelisk/@v/v1.30.0.zip": {
+    "https://proxy.golang.org/github.com/bazelbuild/bazelisk/@v/v1.31.0.zip": {
       "type": "sha256",
-      "value": "7443c12782305bd245cef27b0268a59795abb5b7df7bf0f2f3f9861a5ed07a8e"
+      "value": "10c62969ad3866bad4b5c9963d65f242fe64554eef8c4729742f1e55dd41f9b2"
     }
   }
 }
