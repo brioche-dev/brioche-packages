@@ -3,7 +3,7 @@ import { npmInstallGlobal } from "nodejs";
 
 export const project = {
   name: "webpack_cli",
-  version: "7.3.1",
+  version: "7.3.3",
   extra: {
     packageName: "webpack-cli",
   },
