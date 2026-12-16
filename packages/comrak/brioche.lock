@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/comrak/0.59.0/download": {
+    "https://crates.io/api/v1/crates/comrak/1.4.0/download": {
       "type": "sha256",
-      "value": "3adf553d37681e21753316065ad5a763d9513f81c910e250576c572114a8eb06"
+      "value": "dc179d5a9febc067dc026c37f750662d63cafa8f35ebe6ff797acb44d38e195f"
     }
   }
 }
