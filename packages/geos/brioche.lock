@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/libgeos/geos.git": {
-      "3.15.0": "d0228513abb0c29c185443cf2bfb06c9281024b5"
+      "3.15.1": "355bdf141fbe22ba87d80c8324fc23213bfe7bcd"
     }
   }
 }
