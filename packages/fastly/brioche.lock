@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/fastly/cli.git": {
-      "v17.1.0": "3e9473d248429bad874e848281f0e91ad6f41ea8"
+      "v18.0.0": "5a3dca3181cc3dd7f4b15c053a301c31378c85ae"
     }
   }
 }
