@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/tombi-toml/tombi.git": {
-      "v1.11.2": "ee0f2827f28a70ef46dc7cbe6a16c21bab4472f8"
+      "v1.12.0": "461ff559215703be631ca90b0ef644ed917ed76d"
     }
   }
 }
