@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/!zxilly/go-size-analyzer/@v/v1.14.1.info": {
+    "https://proxy.golang.org/github.com/!zxilly/go-size-analyzer/@v/v1.15.0.info": {
       "type": "sha256",
-      "value": "ce45a0ae4d85b3185064c58d9dff294f740d176dcac69a67edb90263358e886c"
+      "value": "4043b86edb50b3471f9c3eceb283edbabd52227ad63d79a82b9656bb3f82b1b6"
     },
-    "https://proxy.golang.org/github.com/!zxilly/go-size-analyzer/@v/v1.14.1.zip": {
+    "https://proxy.golang.org/github.com/!zxilly/go-size-analyzer/@v/v1.15.0.zip": {
       "type": "sha256",
-      "value": "69f1446a567b7ce9240b24afee39ba789a8ee9271b34645e9f6089834a8a93de"
+      "value": "755aaa96e0d4b2d089353a7f14ed36b0dc0a4f2952a3b90cf62358b923f90e5a"
     }
   }
 }
