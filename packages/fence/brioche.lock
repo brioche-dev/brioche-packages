@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/!use-!tusk/fence/@v/v0.1.62.info": {
+    "https://proxy.golang.org/github.com/!use-!tusk/fence/@v/v0.1.70.info": {
       "type": "sha256",
-      "value": "452a8ce629ab3dbffa237c95e5bbe3a6ed76a1de75fe4040f6407b25902f14d7"
+      "value": "c842922ab1f73ab9f57b98371a73bb2137b7427430e9f67656d3209d4d4864e7"
     },
-    "https://proxy.golang.org/github.com/!use-!tusk/fence/@v/v0.1.62.zip": {
+    "https://proxy.golang.org/github.com/!use-!tusk/fence/@v/v0.1.70.zip": {
       "type": "sha256",
-      "value": "bb422e0acc769e5bb6c9750469857103d1fcccc017631ea574a006e7150c8ac1"
+      "value": "2d5e7ab6517ab235b85909258b0bc430e1a305ab78becf51e1a36500ee4b9139"
     }
   }
 }
