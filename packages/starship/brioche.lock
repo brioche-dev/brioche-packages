@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/starship/starship.git": {
-      "v1.27.0": "f8e4e2155542cc84f49b342122d371f74e0ad253"
+      "v1.28.0": "ba231256ab937d08262f9081103eae88081d343f"
     }
   }
 }
