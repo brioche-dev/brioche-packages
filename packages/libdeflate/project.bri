@@ -3,7 +3,7 @@ import { cmakeBuild } from "cmake";
 
 export const project = {
   name: "libdeflate",
-  version: "1.26",
+  version: "1.27",
   repository: "https://github.com/ebiggers/libdeflate",
 };
 

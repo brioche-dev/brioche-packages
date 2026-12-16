@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/ebiggers/libdeflate": {
-      "v1.26": "92e6a0db9fa848d742f9eb286c92afc60f2c3dda"
+      "v1.27": "d168ceba9e89e6db03f463dfb0b05e1cf5dd2cf3"
     }
   }
 }
