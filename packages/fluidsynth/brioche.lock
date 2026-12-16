@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/FluidSynth/fluidsynth": {
-      "v2.6.2": "c3b244ddfd094489a5490beee013c621a504adf2"
+      "v2.6.4": "38a823746e55b19aa703efaecd5933e214bc2d6f"
     }
   }
 }

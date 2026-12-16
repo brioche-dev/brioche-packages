@@ -10,7 +10,7 @@ import readline from "readline";
 
 export const project = {
   name: "fluidsynth",
-  version: "2.6.2",
+  version: "2.6.4",
   repository: "https://github.com/FluidSynth/fluidsynth",
 };
 
