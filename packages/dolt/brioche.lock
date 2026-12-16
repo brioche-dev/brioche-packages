@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/dolthub/dolt.git": {
-      "v2.4.2": "9c835f4dc7974bb50083ab121c097cc903a91997"
+      "v2.8.4": "757ec9346feb922c650464fe5ae405306400f706"
     }
   }
 }
