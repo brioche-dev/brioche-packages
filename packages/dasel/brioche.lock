@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/tomwright/dasel/v3/@v/v3.11.2.zip": {
+    "https://proxy.golang.org/github.com/tomwright/dasel/v3/@v/v3.12.1.zip": {
       "type": "sha256",
-      "value": "28b557bff5e0c72ccb0c624633918206e24240007c08778e6cf98b71b75f00b1"
+      "value": "96f4cb174c7df9285278f47e2643b5602b3bf97d55d105cb125d0c718794372c"
     }
   }
 }
