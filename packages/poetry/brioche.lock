@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/python-poetry/poetry": {
-      "2.5.1": "94b6e35b9091991887aa54feeb3771a86d3bd692"
+      "2.5.3": "07025d0628a2d7b3af9650cefef645bac5bbd290"
     }
   }
 }
