@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/bacon/3.26.0/download": {
+    "https://crates.io/api/v1/crates/bacon/3.27.0/download": {
       "type": "sha256",
-      "value": "2550a220971b0d2c96e0fd698ba12945bfca3e9bf53fdf26af1f5fa001e6a6e3"
+      "value": "c499e28bd46251f772e860b0a477fde2888108d2b0789910706a7cee4809a296"
     }
   }
 }
