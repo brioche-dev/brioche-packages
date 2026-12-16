@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/sahlberg/libnfs.git": {
-      "libnfs-8.0.0": "5b1bc60260b5ddac34900c5315010b88b73e7edd"
+      "libnfs-8.1.0": "5c48d277783073a1be5aa3ce8ff1ca9a690c20a0"
     }
   }
 }
