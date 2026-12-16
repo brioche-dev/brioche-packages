@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/FiloSottile/age": {
-      "v1.3.2": "b74dce4cdbe35b5e5f66c06d9612b72f89028758"
+      "v1.4.0": "27282b6f4feedd127d810e21e119d1ca61fcbadb"
     }
   }
 }
