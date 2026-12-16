@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/codebook-lsp/0.4.0/download": {
+    "https://crates.io/api/v1/crates/codebook-lsp/0.4.1/download": {
       "type": "sha256",
-      "value": "c7b72fe8af89666aaf8955baf73b9f50600b61fe83f7b87fdf9655844ee16650"
+      "value": "2f88596c2a16eec032abe60af410d1cb00901eef13a7117e2270d66ce1f830fe"
     }
   }
 }
