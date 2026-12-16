@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/n0-computer/dumbpipe.git": {
-      "v0.39.0": "6c4990dc0c49f3c93947ef6ebeafcf846a6532e0"
+      "v0.40.4": "db77f9fba667e5b9cfd741821aceaac690efc375"
     }
   }
 }
