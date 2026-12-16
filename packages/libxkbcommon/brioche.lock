@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/xkbcommon/libxkbcommon": {
-      "xkbcommon-1.13.2": "d1442aaa6b635551182e83c3b55037f4c118c962"
+      "xkbcommon-1.13.3": "0d62b9dd1598fae61c7432501ee038446a4f9cf8"
     }
   }
 }
