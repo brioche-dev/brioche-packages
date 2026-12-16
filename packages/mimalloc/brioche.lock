@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/microsoft/mimalloc": {
-      "v3.4.1": "477c1d71c75a92255b3bdffb6f9dcae0c31d21c8"
+      "v3.7.2": "d152301e379fd5040408a9a1f60b4b0db9811ab4"
     }
   }
 }
