@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/rusq/slackdump/v4/@v/v4.5.5.info": {
+    "https://proxy.golang.org/github.com/rusq/slackdump/v4/@v/v4.6.0.info": {
       "type": "sha256",
-      "value": "8ab3ce8b9e73465ded187da5d72f30ab93a4ce18b5751eb61d01f533b96f280e"
+      "value": "1fa32b195e7df6ac180d78558b06a455dfd76ef3817ac125f47bb1b14972d1e1"
     },
-    "https://proxy.golang.org/github.com/rusq/slackdump/v4/@v/v4.5.5.zip": {
+    "https://proxy.golang.org/github.com/rusq/slackdump/v4/@v/v4.6.0.zip": {
       "type": "sha256",
-      "value": "80719b140b7eb1a073c1a5ab062a592f530fb4ac4f3e4d189234a6d66ed65dd0"
+      "value": "4eb96899a770f732587f205165a7fa0388cd175424cb3797be4f3ec1e9294edb"
     }
   }
 }
