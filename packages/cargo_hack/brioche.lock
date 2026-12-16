@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-hack/0.6.45/download": {
+    "https://crates.io/api/v1/crates/cargo-hack/0.6.48/download": {
       "type": "sha256",
-      "value": "3570c04182c76b68872933e4b8d72d72d664b177c9b76a40e8808f840ba82996"
+      "value": "82fac07f6039638c93bddca10f08cc686e03d03611f4c59066a1feea1e45d390"
     }
   }
 }
