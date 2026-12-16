@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/cloudfoundry/bosh-cli/v7/@v/v7.11.1.zip": {
+    "https://proxy.golang.org/github.com/cloudfoundry/bosh-cli/v7/@v/v7.11.4.zip": {
       "type": "sha256",
-      "value": "c9e25a1ac5df4b6738705c2f8006c1d34ab3b199c655c2fc4593b76fc8b71de0"
+      "value": "02b8b518ed0557396c704b483fbd140d92115ed8fcff2d265a8027f518025b76"
     }
   }
 }
