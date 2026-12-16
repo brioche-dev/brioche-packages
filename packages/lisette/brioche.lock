@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/lisette/0.13.0/download": {
+    "https://crates.io/api/v1/crates/lisette/0.13.2/download": {
       "type": "sha256",
-      "value": "d8996e372709eb469d43227a7de4cc5efd59852edb2c257442e7d965d1483912"
+      "value": "4d51522438776b0b05ca0a0e53ab6063ec4c4d21b76dad16084e101360ea47d9"
     }
   }
 }
