@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/pamburus/hl.git": {
-      "v0.36.3": "965ce63dc06b8a00136ad322581ce9c0adccfbf3"
+      "v0.36.8": "592810038ed29ad4fe954da15928d2d8a737ad19"
     }
   }
 }
