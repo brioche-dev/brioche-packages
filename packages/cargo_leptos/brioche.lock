@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-leptos/0.3.11/download": {
+    "https://crates.io/api/v1/crates/cargo-leptos/0.3.13/download": {
       "type": "sha256",
-      "value": "2d8cab2c1d4397b3275fd234757d6467c3db7b2fde13377ef9d543a5e80b0be0"
+      "value": "427e57f27e40591f6d062ca27e3b6efae504a9db5cd51bdb1f84bbd635c97818"
     }
   }
 }
