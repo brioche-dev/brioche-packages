@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/stripe/stripe-cli/@v/v1.55.11.zip": {
+    "https://proxy.golang.org/github.com/stripe/stripe-cli/@v/v1.56.4.zip": {
       "type": "sha256",
-      "value": "699db76e0476f246aae095b95f0668834b8259e8756a42fc017da6cfc0012744"
+      "value": "ae5b4fdf64e8b7334d0a36e2f32d86b3961f56cf110da0923ef56353b1fa82bd"
     }
   }
 }
