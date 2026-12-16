@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/centrifugal/centrifugo/v6/@v/v6.10.3.zip": {
+    "https://proxy.golang.org/github.com/centrifugal/centrifugo/v6/@v/v6.10.6.zip": {
       "type": "sha256",
-      "value": "67c642afb6598ad75aac2a25dd13203849c5926fb229b24c632f12d178ee235f"
+      "value": "4feaf0c277455fa6b8a2c57afd793897ec85d7e7c7491ede61f075004499d843"
     }
   }
 }
