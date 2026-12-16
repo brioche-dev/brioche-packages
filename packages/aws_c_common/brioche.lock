@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/awslabs/aws-c-common": {
-      "v1.0.5": "45e9307382f196175f0dbb832a178570924bda96"
+      "v1.0.7": "cbff09898fe5b41c976e76498b8bc8626e16f562"
     }
   }
 }
