@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/kubetail-org/kubetail/archive/refs/tags/cli/v0.18.1.tar.gz": {
+    "https://github.com/kubetail-org/kubetail/archive/refs/tags/cli/v0.18.3.tar.gz": {
       "type": "sha256",
-      "value": "21bdc1241a0e9b92f4bd44fce438920a33fab5d84157c7abdea3766176a5ed9f"
+      "value": "5381adffd8f92b51144885ac738b72f552fbf209f81450a05212213be6526f1d"
     }
   }
 }
