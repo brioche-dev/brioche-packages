@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/Canop/broot.git": {
-      "v1.61.0": "41cb4c78d9d7736dfe83c65f8a393fc962e50662"
+      "v1.63.0": "2dbcad643002ce44b96eabec5201b9ba7aecb5ea"
     }
   }
 }
