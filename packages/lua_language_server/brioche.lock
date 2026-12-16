@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/LuaLS/lua-language-server": {
-      "3.18.2": "b5e57c36a9a27b89eb283861fb8946fa787e37d8"
+      "3.19.4": "3118a3da0a6758930aa8586552dec61b4129132e"
     }
   }
 }
