@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/llvm/llvm-project.git": {
-      "llvmorg-23.1.5": "392dfff97d29b59d77e5cac6d4b6ef2585fe7117"
+      "llvmorg-23.1.8": "8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3"
     }
   }
 }
