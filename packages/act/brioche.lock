@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/nektos/act/@v/v0.2.97.zip": {
+    "https://proxy.golang.org/github.com/nektos/act/@v/v0.2.99.zip": {
       "type": "sha256",
-      "value": "a1f186efcb1aa1fcbfc77e9533d75a334781a76b4a106b2b6c834ff8d0834a9b"
+      "value": "b05b125461a0b9c423fde28b38f535c570f1333810be67f34a48b3ea0aeb1319"
     }
   }
 }
