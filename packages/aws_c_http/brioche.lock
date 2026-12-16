@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/awslabs/aws-c-http": {
-      "v1.3.0": "f97e6cfeb22538d2c7d40d0c340d668413af3eae"
+      "v1.3.2": "d73ecbe0fa253af42d74a349c077c6406d2edaf0"
     }
   }
 }
