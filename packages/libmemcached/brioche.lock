@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/awesomized/libmemcached.git": {
-      "1.1.4": "92d18858b417309f6bdee6bce464a4f3d6a375fd"
+      "1.2.0": "54f10c82412b5ff6f8a7996573780d35c25b2ddb"
     }
   }
 }

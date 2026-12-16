@@ -5,7 +5,7 @@ import { cmakeBuild } from "cmake";
 
 export const project = {
   name: "libmemcached",
-  version: "1.1.4",
+  version: "1.2.0",
   repository: "https://github.com/awesomized/libmemcached.git",
 };
 
