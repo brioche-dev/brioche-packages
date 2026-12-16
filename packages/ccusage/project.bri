@@ -4,7 +4,7 @@ import litellm from "litellm";
 
 export const project = {
   name: "ccusage",
-  version: "20.0.51",
+  version: "20.1.3",
   repository: "https://github.com/ccusage/ccusage.git",
 };
 
