@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/nvm-sh/nvm/archive/refs/tags/v0.41.0.tar.gz": {
+    "https://github.com/nvm-sh/nvm/archive/refs/tags/v0.42.0.tar.gz": {
       "type": "sha256",
-      "value": "532560c9ecc6ef484279fcc1c600e9346537bc7913b891ffd0ec0caca5072694"
+      "value": "aa3cfce7e2e7f408da315c25b4558be540b1f7372e3894f342be853a1f7e3b4d"
     }
   }
 }
