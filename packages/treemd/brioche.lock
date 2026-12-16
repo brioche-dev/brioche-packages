@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/treemd/0.10.0/download": {
+    "https://crates.io/api/v1/crates/treemd/0.13.0/download": {
       "type": "sha256",
-      "value": "b94ae4661a440a22d783732046995981cd0ca3aac5fff3453820f17cbcfdadc0"
+      "value": "3290972027adececaad2e1a01c4a34a3b4adba1ce87f35d8a6f155a61d4b3d98"
     }
   }
 }

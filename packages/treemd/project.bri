@@ -3,7 +3,7 @@ import { cargoBuild } from "rust";
 
 export const project = {
   name: "treemd",
-  version: "0.10.0",
+  version: "0.13.0",
   extra: {
     crateName: "treemd",
   },
