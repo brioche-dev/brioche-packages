@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/zubanls/zuban.git": {
-      "v0.10.2": "e16faf4016d343b358d2366ce9ab743f6f55167f"
+      "v0.11.2": "e057dcf540ae01db19cd7f6670bd04a6768ca968"
     }
   }
 }
