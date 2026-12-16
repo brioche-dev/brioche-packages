@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/devnullvoid/pvetui/@v/v1.4.3.info": {
+    "https://proxy.golang.org/github.com/devnullvoid/pvetui/@v/v1.4.6.info": {
       "type": "sha256",
-      "value": "4d1ca48693bcf97fc61f66f33d50d29bf297adbb41b682315d8ce5acd3e01a88"
+      "value": "135cdc09f3ffdd05fa0a8ce0858cba5d493d18d4b1ec04166d496ea940ab4763"
     },
-    "https://proxy.golang.org/github.com/devnullvoid/pvetui/@v/v1.4.3.zip": {
+    "https://proxy.golang.org/github.com/devnullvoid/pvetui/@v/v1.4.6.zip": {
       "type": "sha256",
-      "value": "8b6370b9b34933ef147329e1c29cc5c21fc45dee4a3260c938faa98e71eb17f9"
+      "value": "0ab869b9d532f28c7ceed55d673120bae8a05112fca490bb86e204340d1e2088"
     }
   }
 }
