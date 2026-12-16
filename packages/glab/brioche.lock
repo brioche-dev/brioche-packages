@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/gitlab.com/gitlab-org/cli/@v/v1.130.0.zip": {
+    "https://proxy.golang.org/gitlab.com/gitlab-org/cli/@v/v1.140.0.zip": {
       "type": "sha256",
-      "value": "27cb3bf1913f1d409c93a5981fdd7d29695805270b617f529b5d2643ab977f03"
+      "value": "e707084128d3a0bd482b83b36d62e7f5d5274099a204dc0fa42c0ba1dacc7fb3"
     }
   }
 }
