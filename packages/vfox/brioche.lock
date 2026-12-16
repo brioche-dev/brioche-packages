@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/version-fox/vfox/@v/v1.1.0.zip": {
+    "https://proxy.golang.org/github.com/version-fox/vfox/@v/v1.1.1.zip": {
       "type": "sha256",
-      "value": "68c8234f6f46d52dc0781d2ede23f491976b64f512d75ca633683aa2d06eb9e9"
+      "value": "c7a0be5e194875ba6daffc3d33f5ad23aae469cc59cfc88dc3ff73bb571ad690"
     }
   }
 }
