@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/newrelic/newrelic-cli/@v/v0.116.0.zip": {
+    "https://proxy.golang.org/github.com/newrelic/newrelic-cli/@v/v0.117.10.zip": {
       "type": "sha256",
-      "value": "6ecb481ac69bd217277c778ca73b5964f98d4dc4202beea58d402cb53059dc52"
+      "value": "e1b692ebdab892028310568597710e067071ed0577d4c057d8f7eacbb1118534"
     }
   }
 }
