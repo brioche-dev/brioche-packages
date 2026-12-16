@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/bytecodealliance/wasmtime.git": {
-      "v46.0.1": "823d1b8f251494a06288194d0df746191f535ff7"
+      "v51.0.1": "af889753ac9218cb98eb0ed3ffd5e26ee8650c3e"
     }
   }
 }
