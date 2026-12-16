@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/docker/compose/v5/@v/v5.6.0.zip": {
+    "https://proxy.golang.org/github.com/docker/compose/v5/@v/v5.8.1.zip": {
       "type": "sha256",
-      "value": "83c3fd9c5aa785ad8ed9eaccd88b1bb1c6e780e7439aed41da66c740493dc0c6"
+      "value": "91283439c589f741ca178bd4f13a0bccdeaa65b9acbe501f8e7aea77828014f0"
     }
   }
 }
