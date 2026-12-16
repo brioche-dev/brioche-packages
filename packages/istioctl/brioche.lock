@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/istio/istio.git": {
-      "1.32.0": "19cc19624069db78ce5c6940b7be94c540eecfb0"
+      "1.32.1": "bb2b5b93fe0eb525c307b4f62fa98a01bc4dfd39"
     }
   }
 }
