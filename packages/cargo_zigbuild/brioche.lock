@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-zigbuild/0.23.4/download": {
+    "https://crates.io/api/v1/crates/cargo-zigbuild/0.25.0/download": {
       "type": "sha256",
-      "value": "0b0c2fe7d5f1a782047272e3fc1cd44214c450776bbde564bf92b9776dc2d781"
+      "value": "35e0d2acd61e53638f9397453cd24981324fce72485f3278d12d45453706145b"
     }
   }
 }
