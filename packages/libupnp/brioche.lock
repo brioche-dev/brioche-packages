@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/pupnp/pupnp": {
-      "release-22.2.2": "fac0494691434c35243131f66a0b27ea0c29f700"
+      "release-22.4.1": "31e62dc880c77ee0aa481e124d436a28419d9ba7"
     }
   }
 }
