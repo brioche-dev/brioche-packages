@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/prek/0.5.10/download": {
+    "https://crates.io/api/v1/crates/prek/0.6.1/download": {
       "type": "sha256",
-      "value": "b07b6eecae0f3f95ec93dbf3dd4d53271db91699178ee0a533b9bcf8bbb50df1"
+      "value": "f7426c3c19fb181b38183d51a98e5b2de2ee72aafe59bddd8734bca5bc3ba9be"
     }
   }
 }
