@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/ast-grep/ast-grep.git": {
-      "0.51.2": "627f854bc649ddf3eacdaabb5e61c76317da6260"
+      "0.51.4": "b4e26d34ab208745f5af446b287c6939d6c59b9c"
     }
   }
 }
