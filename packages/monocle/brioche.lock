@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/monocle/1.6.1/download": {
+    "https://crates.io/api/v1/crates/monocle/1.6.3/download": {
       "type": "sha256",
-      "value": "d6dbba47a6d44051256536a6005225812de5af0a7788d7a50ed3e2768daa7843"
+      "value": "f23d1065a083d95d314253cb0d7e8ed90b5fb635a937e1cc05712e28588ebffd"
     }
   }
 }
