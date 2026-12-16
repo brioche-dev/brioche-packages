@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.6.11/pipewire-1.6.11.tar.bz2": {
+    "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.6.12/pipewire-1.6.12.tar.bz2": {
       "type": "sha256",
-      "value": "0b32fbbece4591376b45dde5a818bfa5b3517e70913a2f7414e33c47c20b07ee"
+      "value": "21f8e48f8cd0eaf9ade514c5088c267317d2e99c947277841a8480e721147e23"
     }
   }
 }
