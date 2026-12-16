@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/buildpacks/pack/@v/v0.40.11.zip": {
+    "https://proxy.golang.org/github.com/buildpacks/pack/@v/v0.41.0.zip": {
       "type": "sha256",
-      "value": "5a2e04eb480be21315abed091ed740e5ff33f7c9f68741a02564d015003f5618"
+      "value": "23078ea6369b65edf62578f3286422ee67371181aaf6c0d8be3bb72e9872f930"
     }
   }
 }
