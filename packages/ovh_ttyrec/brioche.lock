@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/ovh/ovh-ttyrec": {
-      "v1.2.0.0": "a1da2fe7c8f33748770768533a33ee7a9988e92c"
+      "v1.2.0.1": "f25f5af234a4a65f959fc0f19e17087cb87e11ae"
     }
   }
 }
