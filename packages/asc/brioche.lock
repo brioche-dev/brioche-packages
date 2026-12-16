@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/rorkai/App-Store-Connect-CLI.git": {
-      "6.6.1": "d8ccc609bb0bcb3a4fd169c5fee388d5ba02018b"
+      "7.18.3": "d9c42327bf2256011aa9f1615a4a8e3883ff0a7c"
     }
   }
 }
