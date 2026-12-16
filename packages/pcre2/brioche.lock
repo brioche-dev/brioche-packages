@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/PCRE2Project/pcre2.git": {
-      "pcre2-10.48": "7978954dbd2efc6f2196869290553cf1871b4ce6"
+      "pcre2-10.50": "0553d50c83f3862d5100518110f83ff7f7fe3e49"
     }
   }
 }
