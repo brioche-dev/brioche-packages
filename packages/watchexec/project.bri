@@ -3,7 +3,7 @@ import { cargoBuild } from "rust";
 
 export const project = {
   name: "watchexec",
-  version: "2.7.3",
+  version: "2.9.1",
   extra: {
     crateName: "watchexec-cli",
   },
