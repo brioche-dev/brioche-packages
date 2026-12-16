@@ -2,7 +2,7 @@ import * as std from "std";
 
 export const project = {
   name: "ovh_ttyrec",
-  version: "1.2.0.0",
+  version: "1.2.0.1",
   repository: "https://github.com/ovh/ovh-ttyrec",
 };
 
