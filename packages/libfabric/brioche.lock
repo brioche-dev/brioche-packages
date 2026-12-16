@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/ofiwg/libfabric/releases/download/v2.7.0/libfabric-2.7.0.tar.bz2": {
+    "https://github.com/ofiwg/libfabric/releases/download/v2.8.0/libfabric-2.8.0.tar.bz2": {
       "type": "sha256",
-      "value": "366000427e194d4ce22e272519b608afbebb1fc9915bcf5da924157a8a47fe10"
+      "value": "5de7687d2d097bcb79b7520d34cf5ebc111aa4b36e37c4266cbbd73750f39951"
     }
   }
 }
