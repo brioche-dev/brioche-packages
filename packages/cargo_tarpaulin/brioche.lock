@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-tarpaulin/0.37.5/download": {
+    "https://crates.io/api/v1/crates/cargo-tarpaulin/0.38.1/download": {
       "type": "sha256",
-      "value": "14d5e3998cccd7b5da752019bc219b99f83fdfa8e15d10a0507ad15986ac236f"
+      "value": "70f45d6d16188c25e76d169dc952247a9232540e2abe043ba5912117db16032f"
     }
   }
 }
