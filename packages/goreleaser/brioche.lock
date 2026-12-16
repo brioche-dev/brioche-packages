@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/goreleaser/goreleaser/v2/@v/v2.18.3.info": {
+    "https://proxy.golang.org/github.com/goreleaser/goreleaser/v2/@v/v2.20.6.info": {
       "type": "sha256",
-      "value": "868764e322c74e9eecd67dfb82dbf40ce87d0fe838ff24253ad657a944f4972f"
+      "value": "8e9232908c9d95e34cc9f7f04d9a9327ad839cec345ced056b74978c0919d4d4"
     },
-    "https://proxy.golang.org/github.com/goreleaser/goreleaser/v2/@v/v2.18.3.zip": {
+    "https://proxy.golang.org/github.com/goreleaser/goreleaser/v2/@v/v2.20.6.zip": {
       "type": "sha256",
-      "value": "445c4e91a06cff01d83a06c503a198f81f71dbe229185aaa377eb5febaf1017a"
+      "value": "7a35acd7a5c85e10f281d48565e3c32462ef95172bbca75586ea2d9b19547902"
     }
   }
 }
