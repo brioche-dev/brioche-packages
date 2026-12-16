@@ -8,7 +8,7 @@
   },
   "git_refs": {
     "https://github.com/fonttools/fonttools.git": {
-      "4.67.0": "16f88cb09446ab617a1a788e48ae12e0f0ec5217"
+      "4.69.1": "ff8c937ebb9184b7b6223dcc7ebd006de14927f3"
     }
   }
 }
