@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/rustic-rs/0.11.4/download": {
+    "https://crates.io/api/v1/crates/rustic-rs/0.12.0/download": {
       "type": "sha256",
-      "value": "2cf37b2da4eba9410b85d369efed9e5765419be5406df3fd498b6bf53621188d"
+      "value": "fd1de9078911ec8d61b3fb2c3c6b4e91cdeed37c05b645aa41cb90557c835d15"
     }
   }
 }
