@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/Vulkan-Tools": {
-      "v1.4.368": "1d3fbab1ff5abce9f3eb9f3e7fcf66f455ae4475"
+      "v1.4.371": "47610480b82aa3f15ad42029dbc6571bcfaa653d"
     }
   }
 }
