@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/facebook/pyrefly.git": {
-      "1.4.1": "b726cd5f45eec1443e0f224dedd1dd45dcfb1a5d"
+      "1.5.3": "464fcef1494f6fba5cedaa03fe7a85443e315dc3"
     }
   }
 }
