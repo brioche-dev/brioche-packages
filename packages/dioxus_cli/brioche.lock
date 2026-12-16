@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/dioxus-cli/0.7.10/download": {
+    "https://crates.io/api/v1/crates/dioxus-cli/0.7.12/download": {
       "type": "sha256",
-      "value": "1fcb6578719380a2094f115bbbde340c59b65d2bf1987b8ddbbb9834db6716e6"
+      "value": "7195a0f601c29d3aaced45145dbdf08ebf12b77aca13afb37e74df364c4e6dad"
     }
   }
 }
