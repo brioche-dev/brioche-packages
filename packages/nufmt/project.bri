@@ -7,7 +7,7 @@ export const project = {
   version: "0.1.6",
   repository: "https://github.com/nushell/nufmt.git",
   extra: {
-    gitRef: "13f2f8c3873ae73ba7e95e5e8fd4bdac6c019f5f",
+    gitRef: "0173b4d407f7641650f9c2b4e2e73578049ed182",
   },
 };
 
