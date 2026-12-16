@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/antonmedv/fx.git": {
-      "40.0.0": "21d00a8b382e2174a90b019b879fa47cacadf3b7"
+      "40.0.2": "0cd57fae925d65f2f488b227d9c141316859e893"
     }
   }
 }
