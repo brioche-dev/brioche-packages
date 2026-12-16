@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/rclone/rclone/@v/v1.76.0.zip": {
+    "https://proxy.golang.org/github.com/rclone/rclone/@v/v1.76.1.zip": {
       "type": "sha256",
-      "value": "a816befe2ce61320053bc88207ed2cdc1f12c668df3d037f2f08b5942113d5e9"
+      "value": "5eeb57d5e6a6c6628bb7b428f055ec5af816f6211d0c22556124628e9e4ec5fd"
     }
   }
 }
