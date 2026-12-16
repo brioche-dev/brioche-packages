@@ -3,7 +3,7 @@ import { cmakeBuild } from "cmake";
 
 export const project = {
   name: "magic_enum",
-  version: "0.9.8",
+  version: "0.10.0",
   repository: "https://github.com/Neargye/magic_enum.git",
 };
 
