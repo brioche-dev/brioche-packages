@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/juanfont/headscale": {
-      "v0.29.5": "0f7d1e536bed9f01dd7161f7637af19bb0908335"
+      "v0.29.8": "5aeae67c551d681f79e14be45eddac093c604de8"
     }
   }
 }
