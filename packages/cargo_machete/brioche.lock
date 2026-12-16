@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-machete/0.9.2/download": {
+    "https://crates.io/api/v1/crates/cargo-machete/0.10.1/download": {
       "type": "sha256",
-      "value": "0f134a108e6c4080e558e32421cb85c064da766937fdb5d50dfa57458edc6678"
+      "value": "5b8da2cbb0a4e456c929614f45e7ca3f849c27497c347a7e9229bb3dd4a4570f"
     }
   }
 }
