@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/esnet/iperf.git": {
-      "3.22": "926bd905501b792bd082d2200d1d1a84aa543e3a"
+      "3.22.1": "acc0ed500fb2c421999948a72bb6a9e05af528d8"
     }
   }
 }
