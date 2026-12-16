@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/swc-project/swc": {
-      "v1.16.22": "0cf74ca167e745b03ee65e6645b215a6dc4c690e"
+      "v1.16.31": "2662b89a0bea4c010a31b3fc9b51a9c1824f909c"
     }
   }
 }
