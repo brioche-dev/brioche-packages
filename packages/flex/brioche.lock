@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/westes/flex/releases/download/v2.6.15/flex-2.6.15.tar.gz": {
+    "https://github.com/westes/flex/releases/download/v2.7.21/flex-2.7.21.tar.gz": {
       "type": "sha256",
-      "value": "ba38801d12d38782e36f2ddd66c118aa9ed3cbed9849194c4e68d9894cd739d9"
+      "value": "f85b538f997f50e3f391b87d051021aad41c4335b61a43bf82e82659044bb361"
     }
   }
 }
