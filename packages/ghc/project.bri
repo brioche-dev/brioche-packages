@@ -2,7 +2,7 @@ import * as std from "std";
 
 export const project = {
   name: "ghc",
-  version: "9.14.1",
+  version: "9.14.2",
   repository: "https://gitlab.haskell.org/ghc/ghc",
 };
 
