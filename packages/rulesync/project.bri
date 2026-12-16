@@ -3,7 +3,7 @@ import { npmInstallGlobal } from "nodejs";
 
 export const project = {
   name: "rulesync",
-  version: "43.8.3",
+  version: "50.0.0",
   extra: {
     packageName: "rulesync",
   },
