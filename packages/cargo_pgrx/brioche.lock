@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-pgrx/0.19.3/download": {
+    "https://crates.io/api/v1/crates/cargo-pgrx/0.20.1/download": {
       "type": "sha256",
-      "value": "63418c536503020a9e79c20fd8a33c1b84814fbcb262f684d1b11b9adc7e628a"
+      "value": "7824ce76094cd2dbc015e15b87d50c319c703e924a88ee3575dc963f41c53016"
     }
   }
 }
