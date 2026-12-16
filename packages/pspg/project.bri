@@ -3,7 +3,7 @@ import postgresql from "postgresql";
 
 export const project = {
   name: "pspg",
-  version: "5.9.1",
+  version: "5.9.2",
   repository: "https://github.com/okbob/pspg",
 };
 
