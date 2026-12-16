@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/junegunn/fzf/@v/v0.75.0.info": {
+    "https://proxy.golang.org/github.com/junegunn/fzf/@v/v0.76.0.info": {
       "type": "sha256",
-      "value": "ade396832c37b61b712c29d2390447d2946989cd88667a13ce29dbfdf1d59989"
+      "value": "2b590e2cf6baf726e0784d9e0f9254f6bab55fbf2ec799c2d71e9cb95261cf8b"
     },
-    "https://proxy.golang.org/github.com/junegunn/fzf/@v/v0.75.0.zip": {
+    "https://proxy.golang.org/github.com/junegunn/fzf/@v/v0.76.0.zip": {
       "type": "sha256",
-      "value": "4437a99ca5cd66f38ffaf06efc426094e059444db6f6d854a2f562917130119e"
+      "value": "c27d0f57a0bc05987d3ff1065bf7128f7ad414b44111552a95879331297be25c"
     }
   }
 }
