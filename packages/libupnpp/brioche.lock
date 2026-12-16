@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://www.lesbonscomptes.com/upmpdcli/downloads/libupnpp-1.0.4.tar.gz": {
+    "https://www.lesbonscomptes.com/upmpdcli/downloads/libupnpp-1.0.5.tar.gz": {
       "type": "sha256",
-      "value": "4738a19be51c09bd59a26b28e305172e2052c0e970b2fad92320a2d7cf1157c5"
+      "value": "f83da1bfde4823bb079ce228a2c9abd695274ae572758dbb02159184db150dd0"
     }
   }
 }
