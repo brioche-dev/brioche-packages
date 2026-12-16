@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/anchore/syft/@v/v1.51.1.zip": {
+    "https://proxy.golang.org/github.com/anchore/syft/@v/v1.57.2.zip": {
       "type": "sha256",
-      "value": "3d08aa90aed53188d697cd3c4d60481040c184682dfeacf4a4ea55126702fd61"
+      "value": "f079e4aa87e6489790cb7241b15e3867df5d7cbd745d4928801a14f3be57bd27"
     }
   }
 }
