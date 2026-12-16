@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/Kitware/CMake/releases/download/v4.5.0/cmake-4.5.0.tar.gz": {
+    "https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.tar.gz": {
       "type": "sha256",
-      "value": "424352d6133e8455e020da787008e8dc67abb18820af3532572ab35657e49213"
+      "value": "a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e"
     }
   },
   "git_refs": {
