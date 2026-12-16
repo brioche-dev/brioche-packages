@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/nxtrace/!n!trace-core/@v/v1.7.6.info": {
+    "https://proxy.golang.org/github.com/nxtrace/!n!trace-core/@v/v1.7.7.info": {
       "type": "sha256",
-      "value": "2db349a09aa23f9d0df1ea81311a953888d1e75de090b1ac7f7bfa03cb5471f5"
+      "value": "5d5248024257b74c840f449c6a08054b86ea9ede947a2f88c15a1a778c28e034"
     },
-    "https://proxy.golang.org/github.com/nxtrace/!n!trace-core/@v/v1.7.6.zip": {
+    "https://proxy.golang.org/github.com/nxtrace/!n!trace-core/@v/v1.7.7.zip": {
       "type": "sha256",
-      "value": "1d3606480467ff8dbd5a6412b5979e1874645db7173058576640dd26b9d257c4"
+      "value": "039fef32ee242882053e7619a75d018c2cdc77c9a2b24d6e8b9bd99514450f6c"
     }
   }
 }
