@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/threecpio/0.14.0/download": {
+    "https://crates.io/api/v1/crates/threecpio/0.14.1/download": {
       "type": "sha256",
-      "value": "812a2a91b65cfca91cf9187eb8c829c376df2a0b1e8b6aae395c2575a670a160"
+      "value": "2d2a25ff69b8029d2bdf8c4db3316940f9f00bde04dda583f5c7f8c6fc263411"
     }
   }
 }
