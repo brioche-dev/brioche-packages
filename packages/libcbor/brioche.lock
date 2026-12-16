@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/PJK/libcbor": {
-      "v0.14.1": "4218162778124ab87b108bac3456aecd6d9d1938"
+      "v0.15.1": "c93dd003c7460b19cef70404e466b236927934c3"
     }
   }
 }
