@@ -15,7 +15,7 @@ import sqlite from "sqlite";
 
 export const project = {
   name: "rpm",
-  version: "6.1.0",
+  version: "6.1.1",
   repository: "https://github.com/rpm-software-management/rpm",
 };
 

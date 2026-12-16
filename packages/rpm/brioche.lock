@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/rpm-software-management/rpm": {
-      "rpm-6.1.0-release": "f832c7e69945248dd5bcfcacfd10c176ee300fa2"
+      "rpm-6.1.1-release": "2522d6d20aea9e2e3c9ea12c6f1e4ab8410b125f"
     }
   }
 }
