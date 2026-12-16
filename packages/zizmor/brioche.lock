@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/zizmor/1.32.0/download": {
+    "https://crates.io/api/v1/crates/zizmor/1.33.1/download": {
       "type": "sha256",
-      "value": "d2e0199c3939865a5fa558cae055a13ff94fbe53c28c9bc947982d1cb3ed1dd6"
+      "value": "82f8a58633fbe8fb57b45c54ff2e1a00b055c825716dab2230c7ee86f5d2c61e"
     }
   }
 }
