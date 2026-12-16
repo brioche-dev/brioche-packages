@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/aws/aws-sdk-cpp": {
-      "1.11.929": "c5c9a345d2f09a4c2b029b8cd0b894b8e01bca4e"
+      "1.11.951": "ed940ce68a223a84eada8920b46c22db412f0b2d"
     }
   }
 }
