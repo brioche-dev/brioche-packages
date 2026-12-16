@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/k1!lo!w/tbls/@v/v1.96.1.zip": {
+    "https://proxy.golang.org/github.com/k1!lo!w/tbls/@v/v1.97.0.zip": {
       "type": "sha256",
-      "value": "0defeef0338e9495bec6fa0c1d0e0b7bba5628848031682c45a88c8552377327"
+      "value": "0fc8756554b7f429f83e7d1a2d93be2a7c17a1f081c23848c9b44a55f0dc6d7a"
     }
   }
 }
