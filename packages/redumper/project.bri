@@ -5,7 +5,7 @@ import ninja from "ninja";
 
 export const project = {
   name: "redumper",
-  version: "773",
+  version: "780",
   repository: "https://github.com/superg/redumper.git",
 };
 
