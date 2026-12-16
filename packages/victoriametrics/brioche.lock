@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/VictoriaMetrics/VictoriaMetrics.git": {
-      "v1.156.0": "0c1bf87a0c9843c30566df0c0aa6593466425ac5"
+      "v1.158.0": "6d5ff24883ed5786c22948bc4fd2b5826c0de3c6"
     }
   }
 }
