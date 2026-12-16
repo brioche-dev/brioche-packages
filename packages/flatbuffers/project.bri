@@ -3,7 +3,7 @@ import { cmakeBuild } from "cmake";
 
 export const project = {
   name: "flatbuffers",
-  version: "25.12.19",
+  version: "26.12.11",
   repository: "https://github.com/google/flatbuffers.git",
 };
 
