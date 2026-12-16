@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/navidrome/navidrome/@v/v0.64.2.info": {
+    "https://proxy.golang.org/github.com/navidrome/navidrome/@v/v0.65.0.info": {
       "type": "sha256",
-      "value": "50d0cce531cfbb9a6c33d9e30daca2f55c90021a88e4c06c530a43dadc71d128"
+      "value": "456ee7a826a1bb26ac0b4a76f024ff63e8833994d5cb1b69bb558099a6150faf"
     },
-    "https://proxy.golang.org/github.com/navidrome/navidrome/@v/v0.64.2.zip": {
+    "https://proxy.golang.org/github.com/navidrome/navidrome/@v/v0.65.0.zip": {
       "type": "sha256",
-      "value": "bbb5e17afa183689e17007fb6af3cf655264bd9f2767f5d2b19481d6ca39a8d3"
+      "value": "5d843b4a3e56d19265fdebac2a28d2cddb035a3cd60722aae6d779bd636c7b3f"
     }
   }
 }
