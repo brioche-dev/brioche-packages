@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/astral-sh/ty.git": {
-      "0.0.104": "b4bb5b2c8a620db50ad2f4c4e7055c2a4d51a551"
+      "1.4.0": "d4c667b08fb337e0270f2ddebfd254b75c371803"
     }
   }
 }
