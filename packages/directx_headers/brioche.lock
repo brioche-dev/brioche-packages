@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/microsoft/DirectX-Headers/archive/refs/tags/v1.619.5.tar.gz": {
+    "https://github.com/microsoft/DirectX-Headers/archive/refs/tags/v1.621.0.tar.gz": {
       "type": "sha256",
-      "value": "24a0b7d8079a2dbbc90753c0d8bc812040d052acce2302e69a97c5d873b313b8"
+      "value": "fbf062d3ab260a94661bbeb1309701061bb1c0e6017f7708f91a1b9a0812980b"
     }
   }
 }
