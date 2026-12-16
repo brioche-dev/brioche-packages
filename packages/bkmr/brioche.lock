@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/bkmr/7.8.0/download": {
+    "https://crates.io/api/v1/crates/bkmr/8.11.3/download": {
       "type": "sha256",
-      "value": "1389a875b9400f25a941fe2345ae4c5690694aecbaebfe43b962e6e965fbe9b7"
+      "value": "96188e1336cf6f396b90768a20be3592d8787c6b1762217af6f9734c8d8af30c"
     }
   }
 }
