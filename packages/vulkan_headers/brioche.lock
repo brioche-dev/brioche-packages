@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/Vulkan-Headers": {
-      "v1.4.368": "88487f687f3100ebe1d3559a8a34d971ee85b977"
+      "v1.4.371": "27673755cc88467e5d201001df7152475275a97f"
     }
   }
 }
