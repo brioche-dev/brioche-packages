@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/Vulkan-Utility-Libraries": {
-      "v1.4.368": "5a873d3b75d38ef6a0833589ce3603d63f3f6a9c"
+      "v1.4.371": "0e444b0ae29a920801d1eb5df1046a4932b96131"
     }
   }
 }
