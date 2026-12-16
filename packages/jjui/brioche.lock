@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/idursun/jjui/@v/v0.10.13.zip": {
+    "https://proxy.golang.org/github.com/idursun/jjui/@v/v0.10.14.zip": {
       "type": "sha256",
-      "value": "a94947a656bd39161b3dff99e29c8fbcc1a02643a2c742a10687c37a0b0ca8c0"
+      "value": "c738cfa11d54fba594a0a654a0ceb0bd972b19b4b4ac6fbe2b23f181fc99aac4"
     }
   }
 }
