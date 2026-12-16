@@ -28,7 +28,7 @@
   },
   "git_refs": {
     "https://github.com/BerriAI/litellm": {
-      "v1.109.1": "6c4ead4fc064d14e36b0c69d6795acc130c866bf"
+      "v1.113.5": "ebe477db33621b20f16c2f4c99522e01242cd334"
     }
   }
 }
