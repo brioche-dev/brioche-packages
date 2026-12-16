@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://gitlab.com/gitlab-org/gitlab-pages.git": {
-      "v19.5.5": "af6406225f542b744f98b18e0df2508979e093fa"
+      "v19.7.0": "a382c9a33e8a789033f4f98811c9b4763432c2e9"
     }
   }
 }
