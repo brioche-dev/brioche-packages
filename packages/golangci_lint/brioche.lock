@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/golangci/golangci-lint/v2/@v/v2.14.0.info": {
+    "https://proxy.golang.org/github.com/golangci/golangci-lint/v2/@v/v2.16.0.info": {
       "type": "sha256",
-      "value": "f422467f9aaec5ffe48a7854692d1858d96016ded026b8c29e90dcf04ab50fc2"
+      "value": "9e2d1dc216c834d89bf120aa16ca8445c61eb06c87e596e0b70021bfa3691df1"
     },
-    "https://proxy.golang.org/github.com/golangci/golangci-lint/v2/@v/v2.14.0.zip": {
+    "https://proxy.golang.org/github.com/golangci/golangci-lint/v2/@v/v2.16.0.zip": {
       "type": "sha256",
-      "value": "654f34e1031fd4947ee7adb2d1dc6abf889ea24e07c0c01a14f3e5d754e6bf92"
+      "value": "a693ae43204a808519a71e9e92ecf2b9f3e9623c5e14e0f0b750021e175d406c"
     }
   }
 }
