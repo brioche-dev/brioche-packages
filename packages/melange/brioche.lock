@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/chainguard-dev/melange/@v/v0.62.1.info": {
+    "https://proxy.golang.org/github.com/chainguard-dev/melange/@v/v0.66.4.info": {
       "type": "sha256",
-      "value": "f3a9bcdbfb5c5015edd70fcd9f8d3851d5e1f86c19209453596632d4dfa2ee78"
+      "value": "452da2289ea41ffdc115c4865ab648b113514642eace598ac7b67769713f6bec"
     },
-    "https://proxy.golang.org/github.com/chainguard-dev/melange/@v/v0.62.1.zip": {
+    "https://proxy.golang.org/github.com/chainguard-dev/melange/@v/v0.66.4.zip": {
       "type": "sha256",
-      "value": "5b2bb25a03a34b3505533117d3799eb1f1bf3252ca844fc7502ab6dc2ced4979"
+      "value": "a492955d116fae1daa3a2049bc06dc83b2ea6f46011be770563eddcebe3d1e6a"
     }
   }
 }
