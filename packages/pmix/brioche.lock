@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/openpmix/openpmix/releases/download/v6.1.0/pmix-6.1.0.tar.gz": {
+    "https://github.com/openpmix/openpmix/releases/download/v5.0.12/pmix-5.0.12.tar.gz": {
       "type": "sha256",
-      "value": "706f06bdafdbb99fc62300b1a9eb1731075057faccc3461fa022aff6a8a5be55"
+      "value": "20222c5b749d9d8a85884d9cc63210089a94b2c1f4d47fa6941f022f3cfc07dc"
     }
   }
 }

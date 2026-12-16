@@ -13,7 +13,7 @@ import zlibNg from "zlib_ng";
 
 export const project = {
   name: "pmix",
-  version: "6.1.0",
+  version: "5.0.12",
   repository: "https://github.com/openpmix/openpmix",
 };
 
