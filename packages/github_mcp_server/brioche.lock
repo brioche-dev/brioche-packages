@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/github/github-mcp-server/@v/v1.5.0.info": {
+    "https://proxy.golang.org/github.com/github/github-mcp-server/v2/@v/v2.3.0.info": {
       "type": "sha256",
-      "value": "e37f80241c7f455082800cecc9bcfffec21162bae704ff7e2c50a114dd8fa867"
+      "value": "631b0add5fc90d9def2939f0c6f8fc36402a14d68da731286066342c808aa058"
     },
-    "https://proxy.golang.org/github.com/github/github-mcp-server/@v/v1.5.0.zip": {
+    "https://proxy.golang.org/github.com/github/github-mcp-server/v2/@v/v2.3.0.zip": {
       "type": "sha256",
-      "value": "5212045598047eb83900f7e3f0069a485710b1bb5f5a019fb91c18bfa7634dc0"
+      "value": "3e777078a6c98576eb0767ab4cbc3c39f2eea1e6fdcc7a26c1d362e89bda68fe"
     }
   }
 }
