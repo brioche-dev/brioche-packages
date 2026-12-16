@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/esri/lerc": {
-      "v4.3.0": "bbd9531494ac54e49134a19acf4faab4d5cbb7cd"
+      "v4.3.1": "41fcb1e42c45a57316f532b9dd775454966d5e6f"
     }
   }
 }
