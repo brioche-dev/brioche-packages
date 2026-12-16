@@ -6,10 +6,10 @@ import { nushellRunnable, type NushellRunnable } from "nushell";
 
 export const project = {
   name: "libyuv",
-  version: "1949",
+  version: "1993",
   repository: "https://chromium.googlesource.com/libyuv/libyuv.git",
   extra: {
-    gitRef: "5d03bf9bab5693ccf692f18b538d8d9c00387c73",
+    gitRef: "f3dfcf65a7f2a966ebb06a21a3aca97cb795d45d",
   },
 };
 
