@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/facebookincubator/fizz/archive/refs/tags/v2026.11.09.00.tar.gz": {
+    "https://github.com/facebookincubator/fizz/archive/refs/tags/v2026.12.14.00.tar.gz": {
       "type": "sha256",
-      "value": "d0d32a2c05cca234ae9579a93583ff8c495a7a8e751e8ffb3674a99af628047b"
+      "value": "38270625d91674ee8b0abca0150152e5732eef9aeb9de6ae04c085bd802b5a8d"
     }
   }
 }
