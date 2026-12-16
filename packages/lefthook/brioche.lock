@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/evilmartians/lefthook/v2/@v/v2.2.2.zip": {
+    "https://proxy.golang.org/github.com/evilmartians/lefthook/v2/@v/v2.3.3.zip": {
       "type": "sha256",
-      "value": "b4a778fbdcd79dc957863192ea1a26b3247212bc1353afeb2dcf07cb99fbea4f"
+      "value": "0ca6ed4a2d87e6c44748e009809ae53e50c0d7182ef85c0dc415dce060616a73"
     }
   }
 }
