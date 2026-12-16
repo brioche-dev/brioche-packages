@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/hashicorp/terraform.git": {
-      "v1.16.2": "82e042fb6372443813f6759056308d6adc642fa1"
+      "v1.17.3": "ae1d170d0a48b0b5f70666c43d6d190c9ca49b55"
     }
   }
 }
