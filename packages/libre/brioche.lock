@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/baresip/re": {
-      "v4.13.0": "b827bcaf55a18be141ca7bcee1e22872a3a29656"
+      "v4.14.0": "7e18b65d09696a1b0418888d82be2e44e2917af6"
     }
   }
 }
