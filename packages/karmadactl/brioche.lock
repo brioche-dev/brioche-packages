@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/karmada-io/karmada/@v/v1.19.1.info": {
+    "https://proxy.golang.org/github.com/karmada-io/karmada/@v/v1.19.2.info": {
       "type": "sha256",
-      "value": "105d57d88e854f2678599f1adadac64209e9e6b63b935f38d43c63a9c0a5b660"
+      "value": "973db7e4a86e5a61b7cd4077560e02b3e78a36510db0e14e8dac53037bc9f6b9"
     },
-    "https://proxy.golang.org/github.com/karmada-io/karmada/@v/v1.19.1.zip": {
+    "https://proxy.golang.org/github.com/karmada-io/karmada/@v/v1.19.2.zip": {
       "type": "sha256",
-      "value": "8555a5b8c19b2463471b5e1fdb39ac9c40a3b645cfff8b80facad59d2a895839"
+      "value": "5c8422f4fbf767a3259e718c86d4b577cba19ad38e023f3da59cbf4b9701fd3d"
     }
   }
 }
