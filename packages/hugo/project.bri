@@ -3,7 +3,7 @@ import { goBuild, goModuleManifest } from "go";
 
 export const project = {
   name: "hugo",
-  version: "0.170.0",
+  version: "0.172.3",
   extra: {
     moduleName: "github.com/gohugoio/hugo",
   },
