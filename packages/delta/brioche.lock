@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/dandavison/delta": {
-      "0.20.1": "b88d2290468449d75950bfa150ea7c1291fe2977"
+      "0.23.0": "45e0bfab569bde6fe90c73d0357cd3c91acbe66e"
     }
   }
 }
