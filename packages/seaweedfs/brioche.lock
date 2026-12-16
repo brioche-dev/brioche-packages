@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/seaweedfs/seaweedfs.git": {
-      "4.53": "4ab66fb76da83700739f5839e62fcaf15fb7d02a"
+      "4.58": "de24ffb097c85e6db7facb198439db38c8952b3a"
     }
   }
 }
