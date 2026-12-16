@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/Vulkan-Profiles": {
-      "v1.4.368": "b502e9b0d7508e06e6300af272548cf0ee32f380"
+      "v1.4.371": "bb615ce0e8359818c66f3ab4f8b1beee96e26972"
     }
   }
 }
