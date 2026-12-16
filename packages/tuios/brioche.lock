@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/!gaurav-!gosain/tuios/@v/v0.13.1.info": {
+    "https://proxy.golang.org/github.com/!gaurav-!gosain/tuios/@v/v0.13.3.info": {
       "type": "sha256",
-      "value": "b22575871b3d4f14bd5d312a0d1b1e80eb5b2fa49e03134e0d1d83cf48ddffd9"
+      "value": "78ad7d5b22c9203016b4286cb5169e7cc8886831951c62406790a69fa9185482"
     },
-    "https://proxy.golang.org/github.com/!gaurav-!gosain/tuios/@v/v0.13.1.zip": {
+    "https://proxy.golang.org/github.com/!gaurav-!gosain/tuios/@v/v0.13.3.zip": {
       "type": "sha256",
-      "value": "724628472f85ad095d03bbf7152c50ccbb6b99269b0ec83ec2085fcf7f8291fa"
+      "value": "b2924c6fdfaac0bba5bca42553a2f12a6c4280068621f9aa0dfffdf78d1c158d"
     }
   }
 }
