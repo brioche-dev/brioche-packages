@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://monkeysaudio.com/files/MAC_1347_SDK.zip": {
+    "https://monkeysaudio.com/files/MAC_1361_SDK.zip": {
       "type": "sha256",
-      "value": "6aec852ecf38ef91c0b323b83356f16cc6d485f1cc7a338151e60995a87e8166"
+      "value": "b733abc63555d5ae1cc70075a07d2ab1bd6527a6093c820382f82dd6a9dbd10c"
     }
   }
 }
