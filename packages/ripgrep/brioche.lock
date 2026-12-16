@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/BurntSushi/ripgrep.git": {
-      "15.1.0": "af60c2de9d85e7f3d81c78601669468cf02dabab"
+      "16.0.0": "669cb4c755db20b26c3af3d923c042ae224c7496"
     }
   }
 }
