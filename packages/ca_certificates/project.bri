@@ -4,7 +4,7 @@ import { nushellRunnable, type NushellRunnable } from "nushell";
 
 export const project = {
   name: "ca_certificates",
-  version: "2026-11-05",
+  version: "2026-12-03",
 };
 
 const source = Brioche.download(
