@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/superseedr/1.0.17/download": {
+    "https://crates.io/api/v1/crates/superseedr/1.0.18/download": {
       "type": "sha256",
-      "value": "24239f7df06f568f67dd207c7017378c4a679d64b88391caea4234918b43185f"
+      "value": "901ffa81b63d3cdc6778e773d930c661fe0da952886921de9c23aae9d7f5cc5e"
     }
   }
 }
