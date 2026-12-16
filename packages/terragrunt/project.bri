@@ -3,7 +3,7 @@ import { goBuild } from "go";
 
 export const project = {
   name: "terragrunt",
-  version: "1.2.2",
+  version: "1.2.4",
   extra: {
     moduleName: "github.com/gruntwork-io/terragrunt",
   },

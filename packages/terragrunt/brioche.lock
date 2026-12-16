@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/gruntwork-io/terragrunt/@v/v1.2.2.zip": {
+    "https://proxy.golang.org/github.com/gruntwork-io/terragrunt/@v/v1.2.4.zip": {
       "type": "sha256",
-      "value": "17184ae018b0422d1cc12d53c43b2fd8268ad0871b5ab36c81855547f51c9ff1"
+      "value": "18cbb1a0f80bdbd74d9fef51696318df3bedf1e91a14f2d94c81fa202f61f38d"
     }
   }
 }
