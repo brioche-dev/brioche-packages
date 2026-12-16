@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/carapace-sh/carapace-bin/@v/v1.8.2.zip": {
+    "https://proxy.golang.org/github.com/carapace-sh/carapace-bin/@v/v1.8.6.zip": {
       "type": "sha256",
-      "value": "9b0a7d3cddcd92d152da9aca0641464c910d803e93327f096548d085872992ed"
+      "value": "04af961272db0d38e740100f2e4885cf2f1803865f2408424b7e73419e042ada"
     }
   }
 }
