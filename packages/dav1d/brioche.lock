@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://downloads.videolan.org/pub/videolan/dav1d/1.5.4/dav1d-1.5.4.tar.xz": {
+    "https://downloads.videolan.org/pub/videolan/dav1d/1.5.5/dav1d-1.5.5.tar.xz": {
       "type": "sha256",
-      "value": "686616b7c69eb88d44459391ab25cac13b6647a3b288835c5784e71c1514a5c5"
+      "value": "ca96b1d0ba3f01f55de7231d775892b64994ba061aaeeaaa4f662a390b3abf9e"
     }
   }
 }
