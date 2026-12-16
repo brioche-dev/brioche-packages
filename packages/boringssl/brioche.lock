@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/google/boringssl/releases/download/0.20261105.0/boringssl-0.20261105.0.tar.gz": {
+    "https://github.com/google/boringssl/releases/download/0.20261208.0/boringssl-0.20261208.0.tar.gz": {
       "type": "sha256",
-      "value": "2df2b287f3406a3d2f7f51dccb82cffbddf6cf981811e8edcfffe8fbf02c3ac4"
+      "value": "422f8e945310dfb2100521335623739108501440eb2ebdefc0bb68f060a695f6"
     }
   }
 }
