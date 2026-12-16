@@ -4,7 +4,7 @@ import { cmakeBuild } from "cmake";
 
 export const project = {
   name: "re2",
-  version: "2025-11-05",
+  version: "2026-12-08",
   repository: "https://github.com/google/re2.git",
 };
 
