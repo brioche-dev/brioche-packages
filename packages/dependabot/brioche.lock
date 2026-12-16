@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/dependabot/cli/@v/v1.97.0.zip": {
+    "https://proxy.golang.org/github.com/dependabot/cli/@v/v1.99.0.zip": {
       "type": "sha256",
-      "value": "c3e7a2600524030eab4f41ee371e41fb66a3fee720ab18f25a70e1bb74732d02"
+      "value": "c0471f85bfe99facfb9d88f08af23a68419b81a94b36bb438c935c6d1c1e75a0"
     }
   }
 }
