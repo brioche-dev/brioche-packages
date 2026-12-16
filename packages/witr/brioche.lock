@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/pranshuparmar/witr/@v/v0.3.4.info": {
+    "https://proxy.golang.org/github.com/pranshuparmar/witr/@v/v0.4.0.info": {
       "type": "sha256",
-      "value": "1527a3cae3d2d6ba66534adc024a60e4cdba075a26b823faf38269608d4a9a45"
+      "value": "a14b88c4e4844e7c9f6496521ee4174e7e79f0fd0caa04e7a01c7606ba97b55f"
     },
-    "https://proxy.golang.org/github.com/pranshuparmar/witr/@v/v0.3.4.zip": {
+    "https://proxy.golang.org/github.com/pranshuparmar/witr/@v/v0.4.0.zip": {
       "type": "sha256",
-      "value": "f30dbd2b2d337bd31edbb011da777607762f99c90bf3701f8c2a0bc5669a4612"
+      "value": "40050f50483f76ae2094e2d3556952fccd352256145dc9f0bff9f37aa6c7c894"
     }
   }
 }
