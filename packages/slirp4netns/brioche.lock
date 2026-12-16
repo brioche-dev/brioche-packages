@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/rootless-containers/slirp4netns/archive/refs/tags/v1.3.7.tar.gz": {
+    "https://github.com/rootless-containers/slirp4netns/archive/refs/tags/v1.3.8.tar.gz": {
       "type": "sha256",
-      "value": "79079c69149c9d7ec81f5f5a7e705951dc788bc5e300849e3adfef69f8232836"
+      "value": "f08d0ba25c93778b851fa846f9a452216dae094f5137b64dd5ab36c809f703d5"
     }
   }
 }
