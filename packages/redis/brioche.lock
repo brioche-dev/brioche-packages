@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/redis/redis": {
-      "8.10.1": "3399357e7c17b668289386b8a15a3037bc4527b1"
+      "8.12.2": "048c952b2e2625af56ed152431a18556804a322d"
     }
   }
 }
