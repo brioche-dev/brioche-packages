@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/rbspy/0.55.0/download": {
+    "https://crates.io/api/v1/crates/rbspy/0.56.0/download": {
       "type": "sha256",
-      "value": "bbf991d58d7b51317737da53c1cdeffd161eaefa34d5903669b379cd47c465df"
+      "value": "f764c4caef35e551be672facf3dcfade36dd756dcbf98b42c6d74c2baa6d285b"
     }
   }
 }
