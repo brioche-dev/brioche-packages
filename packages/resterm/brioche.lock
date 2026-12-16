@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/unkn0wn-root/resterm/@v/v1.7.2.info": {
+    "https://proxy.golang.org/github.com/unkn0wn-root/resterm/@v/v1.18.4.info": {
       "type": "sha256",
-      "value": "abb3a5e67c2a347d62a113bf6d3e883ba8532307d56ca4d1f67c6d570bf26617"
+      "value": "06046d05cb44da318df323dc4cdb79b40aa2b79acb2d0ffd7ea134ef4c91f982"
     },
-    "https://proxy.golang.org/github.com/unkn0wn-root/resterm/@v/v1.7.2.zip": {
+    "https://proxy.golang.org/github.com/unkn0wn-root/resterm/@v/v1.18.4.zip": {
       "type": "sha256",
-      "value": "91c9cdfa3bfb9579843f8282d8b966aae264f58b94d06089e19e665c8ad68db9"
+      "value": "b1b78cf0c520f0e74458f09e1a3b7ec7d65ce315c4245c6b005ba0f6dea820a8"
     }
   }
 }
