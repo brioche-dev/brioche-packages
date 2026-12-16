@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/chainguard.dev/apko/@v/v1.4.11.info": {
+    "https://proxy.golang.org/chainguard.dev/apko/@v/v1.5.17.info": {
       "type": "sha256",
-      "value": "0e323bd6bde6c04324d7eb6e4994f0f78490311a92d0fcf1a0e62f4bdd680f71"
+      "value": "9c88f51d709aaf79171a664f0b56c03b70d4d3ee03bcc63ff44ca870961e362d"
     },
-    "https://proxy.golang.org/chainguard.dev/apko/@v/v1.4.11.zip": {
+    "https://proxy.golang.org/chainguard.dev/apko/@v/v1.5.17.zip": {
       "type": "sha256",
-      "value": "a600833883c0636b013d69bd58a65e2654426ebf2d51074389dd74ca8ad684bf"
+      "value": "6a6733bb4fb39b8db27ec5dcfffa23f69872bbba579ab882bd979f3183871375"
     }
   }
 }
