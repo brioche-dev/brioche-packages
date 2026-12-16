@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/awslabs/aws-c-s3": {
-      "v1.5.2": "bc923d67e7aa85fa715c46bd95c0c5711148873c"
+      "v1.5.3": "801646a5ee4a7c10bf521180b8a3d588685b7cbe"
     }
   }
 }
