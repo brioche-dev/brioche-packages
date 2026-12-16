@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/cloudnative-pg/cloudnative-pg/@v/v1.30.1.info": {
+    "https://proxy.golang.org/github.com/cloudnative-pg/cloudnative-pg/@v/v1.31.0.info": {
       "type": "sha256",
-      "value": "d8a898a69a26f4f789c226f17297b86fbdf4402f18ad43cc512b2bf6dc11a8de"
+      "value": "74859d8c98e72d9988c440647093abde97088849ccd87a93a71493e50d3db75f"
     },
-    "https://proxy.golang.org/github.com/cloudnative-pg/cloudnative-pg/@v/v1.30.1.zip": {
+    "https://proxy.golang.org/github.com/cloudnative-pg/cloudnative-pg/@v/v1.31.0.zip": {
       "type": "sha256",
-      "value": "bfcdf495ee2c31ac35a5b49dd7c442d5e50a300c56157f1df8c9b7b1c57674d9"
+      "value": "fdb4ef605b8392a7bc020446cd702a9ac744212575fd40a9578e71e75d0f21a9"
     }
   }
 }
