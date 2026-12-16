@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/tofuutils/tenv/v4/@v/v4.16.2.zip": {
+    "https://proxy.golang.org/github.com/tofuutils/tenv/v4/@v/v4.16.9.zip": {
       "type": "sha256",
-      "value": "fe8b6f573beb5ee140aba52f75278907df554a449da58604e61c7825de0d86d2"
+      "value": "5fa67168ef6af7f39c3a9d65eaac53f65e71cf25a6dfba6a0453c92a830b9dae"
     }
   }
 }
