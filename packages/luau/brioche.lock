@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/luau-lang/luau": {
-      "0.728": "ddcea05e1cc6f534e5eaac33325690c12f1ed274"
+      "0.750": "d87dca357ec377579c12e68651356f7d08fbedfb"
     }
   }
 }
