@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/zellij/0.46.0/download": {
+    "https://crates.io/api/v1/crates/zellij/0.46.1/download": {
       "type": "sha256",
-      "value": "9d29b585e5754255423db19c8d20d9279e41b6df3676cd28e5763571533f28a5"
+      "value": "16b12992bfd3a631dfc2e27f9611b17ee99f859114bf893a62de4a5c7137c649"
     }
   }
 }
