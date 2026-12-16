@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/fastfloat/fast_float": {
-      "v8.3.2": "42f254836ee416ffcf2f4e6576260003ac33d48c"
+      "v9.0.0": "7b546290044a3ad1f44ca7a36f42356048cc4f57"
     }
   }
 }
