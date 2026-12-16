@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/bootandy/dust.git": {
-      "v1.2.6": "5cc5828d3b6b1c70c8ed6b952fda127639da4d7b"
+      "v1.2.8": "09f8f43d21d5706baa62375c966fbe33c29a38f1"
     }
   }
 }
