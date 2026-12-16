@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/versity/versitygw/@v/v1.8.0.info": {
+    "https://proxy.golang.org/github.com/versity/versitygw/@v/v1.12.0.info": {
       "type": "sha256",
-      "value": "7997563b6ca07f3c2813507ef72b970fc1459771d2289cbcede5900904cf6ee7"
+      "value": "2531f383aabe2d175d0bc03c1664d565f9c7563013614d45d00fd53abe8a8ffb"
     },
-    "https://proxy.golang.org/github.com/versity/versitygw/@v/v1.8.0.zip": {
+    "https://proxy.golang.org/github.com/versity/versitygw/@v/v1.12.0.zip": {
       "type": "sha256",
-      "value": "84bf3989293cfa26852e684992b62a9ff05cda8d93b9290ccdec30ca8ce96250"
+      "value": "c2154e17504aa635867dc5b7c16552d7bdb0d3d8d3ba102e4b52b07da3f2ad96"
     }
   }
 }
