@@ -13,7 +13,7 @@ import yaz from "yaz";
 
 export const project = {
   name: "yazpp",
-  version: "1.9.2",
+  version: "1.10.0",
   repository: "https://github.com/indexdata/yazpp",
 };
 
