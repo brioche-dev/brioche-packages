@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/awslabs/aws-c-mqtt": {
-      "v1.1.3": "770376de6a4a3255f14389828cd9092cecb63578"
+      "v1.1.5": "0b1f41859071c8908bae18dd1090066f4bc10e5f"
     }
   }
 }
