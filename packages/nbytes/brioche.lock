@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/nodejs/nbytes.git": {
-      "v0.1.4": "3e858fde1f941bf38dd0a6512e54fb13d88f344f"
+      "v0.1.5": "6b3ca0b0d96a28266359cc2bdd3708568a5eb391"
     }
   }
 }

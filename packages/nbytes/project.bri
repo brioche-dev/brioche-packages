@@ -3,7 +3,7 @@ import { cmakeBuild } from "cmake";
 
 export const project = {
   name: "nbytes",
-  version: "0.1.4",
+  version: "0.1.5",
   repository: "https://github.com/nodejs/nbytes.git",
 };
 
