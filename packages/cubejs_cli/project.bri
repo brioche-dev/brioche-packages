@@ -3,7 +3,7 @@ import { npmInstallGlobal } from "nodejs";
 
 export const project = {
   name: "cubejs_cli",
-  version: "1.8.26",
+  version: "1.8.35",
   extra: {
     packageName: "cubejs-cli",
   },
