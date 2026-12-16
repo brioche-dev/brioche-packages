@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/ofalk/libdnet": {
-      "libdnet-1.18.2": "024ab07d88a2f70ab161cfc0a41f460cb046133f"
+      "libdnet-1.18.3": "e67465739ad321a1d9445804aaf3afc81d0d5a2f"
     }
   }
 }
