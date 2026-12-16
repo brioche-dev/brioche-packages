@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/rust-lang/rust-analyzer.git": {
-      "2026-08-10.1": "f938641be53c2e4bacd7dc46bddb74825a3e9d28"
+      "2026-12-14": "ff273878e4617eb21b16406673b1fa4faa5b6632"
     }
   }
 }
