@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-minimal-versions/0.1.37/download": {
+    "https://crates.io/api/v1/crates/cargo-minimal-versions/0.1.40/download": {
       "type": "sha256",
-      "value": "ff1831d2ec0173f0d386624ff52e0bb953942502221cac81dd2d19cc0d81f4f1"
+      "value": "6b9ec4c2cfab93fc5d87524a8501688182a76c08ff19f60dc7d8b93258c252b4"
     }
   }
 }
