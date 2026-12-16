@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/miniflux.app/v2/@v/v2.3.2.zip": {
+    "https://proxy.golang.org/miniflux.app/v2/@v/v2.3.6.zip": {
       "type": "sha256",
-      "value": "c0ddfe3138be04546ba100625b3160d4105839093cfb97591d5216acd8898b66"
+      "value": "f7d161177ee477648aa5c22cc3ec309069e935304d90b2cab883f28334bc8134"
     }
   }
 }
