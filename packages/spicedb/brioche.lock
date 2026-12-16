@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/authzed/spicedb/@v/v1.57.1.zip": {
+    "https://proxy.golang.org/github.com/authzed/spicedb/@v/v1.58.0.zip": {
       "type": "sha256",
-      "value": "096795c7395c6aefca49d3758239be68bfcfc0b8f04ea4f8789539a30f644629"
+      "value": "dfba7bcdec7bf2733453379c44917a5a4e1a85375c27ad9ee0e0dba3406e533f"
     }
   }
 }
