@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/dagger/dagger.git": {
-      "v0.21.11": "631cdb609aaddc0037c2ba713e7642cadf645ff4"
+      "v0.21.12": "6ccf00943c1b4f065dea791b6d6ee956573fdabe"
     }
   }
 }
