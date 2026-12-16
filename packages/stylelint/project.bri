@@ -3,7 +3,7 @@ import { npmInstallGlobal } from "nodejs";
 
 export const project = {
   name: "stylelint",
-  version: "18.0.0",
+  version: "18.2.0",
   extra: {
     packageName: "stylelint",
   },
