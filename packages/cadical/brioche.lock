@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/arminbiere/cadical.git": {
-      "rel-3.0.1": "c60730422e758ef1cebe7aeddf2dda31c996bf04"
+      "rel-3.1.0": "6b3d70b9ce00ecbce3f829bab76d185f0e92618c"
     }
   }
 }
