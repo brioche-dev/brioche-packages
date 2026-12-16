@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/vtcode/0.182.4/download": {
+    "https://crates.io/api/v1/crates/vtcode/0.191.1/download": {
       "type": "sha256",
-      "value": "37e45acb4b3784e6e9ddc99d9d91cd853b54c4b48bf60bcc292d54d0bf4e1883"
+      "value": "bda51d6918e90df6ec76b00cf84b17452c930bf1e6524ed83c35795d9c9713bf"
     }
   }
 }
