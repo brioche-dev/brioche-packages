@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://curl.se/download/curl-8.21.0.tar.gz": {
+    "https://curl.se/download/curl-8.24.0.tar.gz": {
       "type": "sha256",
-      "value": "d9b327997999045a24cda50f3983e69e51c516bd8be6ef9842fc7f99135e33bb"
+      "value": "879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4"
     }
   }
 }
