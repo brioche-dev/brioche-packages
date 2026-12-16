@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/wireman/0.3.8/download": {
+    "https://crates.io/api/v1/crates/wireman/0.6.0/download": {
       "type": "sha256",
-      "value": "113c93742a1de40ca6cadb17ac0e8528b66c7a4e41785542c503cd5fbb7c8abe"
+      "value": "592f757e443a132fe80cf0df8ce5c8c42f64a78c20870a8fe3409099c17a7508"
     }
   }
 }
