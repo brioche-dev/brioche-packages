@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/linux-audit/audit-userspace": {
-      "v4.2.1": "00659601cc23dc243bb0f451977636ff77fcf80f"
+      "v4.2.2": "6926b5ae987e6d2c8873b3e0fe55496db3eea98c"
     }
   }
 }
