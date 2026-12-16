@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/docker/buildx/@v/v0.38.0.info": {
+    "https://proxy.golang.org/github.com/docker/buildx/@v/v0.39.1.info": {
       "type": "sha256",
-      "value": "c30660f54ef7d2c82b1422225d8aaaaa6414ee6b213fcb9ad1c0964a758cd5f4"
+      "value": "a0cbf22cf60ba38004b73a936f76ee7440dde81ec944715f2aca777edfb4de6d"
     },
-    "https://proxy.golang.org/github.com/docker/buildx/@v/v0.38.0.zip": {
+    "https://proxy.golang.org/github.com/docker/buildx/@v/v0.39.1.zip": {
       "type": "sha256",
-      "value": "6ccb46246b18417c26924b67330b427e0d118145015fc576a3d6acf64bafb560"
+      "value": "1a2d5ac8383725a3e85b7d7b7e29c294390780be050a5037c64a1775b9260778"
     }
   }
 }
