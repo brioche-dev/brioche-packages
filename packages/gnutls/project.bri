@@ -8,7 +8,7 @@ import p11Kit from "p11_kit";
 
 export const project = {
   name: "gnutls",
-  version: "3.8.13",
+  version: "3.8.14",
   repository: "https://gitlab.com/gnutls/gnutls",
   extra: {
     majorVersion: "3",
