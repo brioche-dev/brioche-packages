@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/derailed/k9s/@v/v0.51.0.info": {
+    "https://proxy.golang.org/github.com/derailed/k9s/@v/v0.60.0.info": {
       "type": "sha256",
-      "value": "ba2598314c4108c972dc66e93e71f6b76a69e8e4a9d0da73a7eabbbae4653938"
+      "value": "6e97e1fd7dc38151a0b43163be43364ea007e404c54670fa654876f7874169c5"
     },
-    "https://proxy.golang.org/github.com/derailed/k9s/@v/v0.51.0.zip": {
+    "https://proxy.golang.org/github.com/derailed/k9s/@v/v0.60.0.zip": {
       "type": "sha256",
-      "value": "6848dac89bdf29df2733e66fff10289829ec6a9cdbc9fe8c5ce7f83c9ce8b82f"
+      "value": "360052139aaf4214fc2c7006cd058192d6ed65e9a751f0a73e29e9278ec3deb2"
     }
   }
 }
