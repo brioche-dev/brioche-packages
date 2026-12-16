@@ -25,9 +25,9 @@
       "type": "sha256",
       "value": "f34c41761022dd093b4b6896d4810782ffbabe30f2d443ff5f083e0cbbb8c737"
     },
-    "https://gitlab.freedesktop.org/mesa/mesa/-/archive/mesa-26.1.4/mesa-mesa-26.1.4.tar.bz2": {
+    "https://gitlab.freedesktop.org/mesa/mesa/-/archive/mesa-26.3.2/mesa-mesa-26.3.2.tar.bz2": {
       "type": "sha256",
-      "value": "941c80d502537cbd0f1a21087eb0fa4d8ae7a80bc11ecce9c08d24471b706436"
+      "value": "9b430e8685c1986d2d999a78843e24f1657efc6d5649940e2952bb76eec04674"
     }
   }
 }
