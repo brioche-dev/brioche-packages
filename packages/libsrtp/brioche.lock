@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/cisco/libsrtp/archive/refs/tags/v2.8.1.tar.gz": {
+    "https://github.com/cisco/libsrtp/archive/refs/tags/v2.8.3.tar.gz": {
       "type": "sha256",
-      "value": "ef5569220749529d778013aae1178391d972570a2b4f7288dda22effa875b07c"
+      "value": "dd658603493bfca0c66acee174c9655083a267f56f69d92a9d931300eb21b059"
     }
   }
 }
