@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/depot/cli.git": {
-      "v2.103.19": "cf9ec7552bcd459d07446605207787c3f21bbfca"
+      "v2.103.53": "429b7623ec2529bc203b9a868acd62e2dbb74fae"
     }
   }
 }
