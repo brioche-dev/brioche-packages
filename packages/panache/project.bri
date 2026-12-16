@@ -3,7 +3,7 @@ import { cargoBuild } from "rust";
 
 export const project = {
   name: "panache",
-  version: "3.18.0",
+  version: "3.21.0",
   repository: "https://github.com/jolars/panache.git",
 };
 

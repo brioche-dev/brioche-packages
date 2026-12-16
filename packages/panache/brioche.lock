@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/jolars/panache.git": {
-      "v3.18.0": "0fefcb26c16cc9dcb6269a0772e68b50c2a93660"
+      "v3.21.0": "08a6c18c738b1578be577b098134d7c81d690f2c"
     }
   }
 }
