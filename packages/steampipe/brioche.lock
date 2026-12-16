@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/turbot/steampipe/v2/@v/v2.4.6.info": {
+    "https://proxy.golang.org/github.com/turbot/steampipe/v2/@v/v2.6.0.info": {
       "type": "sha256",
-      "value": "9a1d04bc1c22d00b0f7256f8ec5b098072c7f1522157323bade751b444515c2e"
+      "value": "7755ae45d14dae66cd63a75f52350f204c226221153c3d8b16b35fbc0443f48c"
     },
-    "https://proxy.golang.org/github.com/turbot/steampipe/v2/@v/v2.4.6.zip": {
+    "https://proxy.golang.org/github.com/turbot/steampipe/v2/@v/v2.6.0.zip": {
       "type": "sha256",
-      "value": "b8da30a8be0b1edb93fc46a25ee01c62cadd70fe0cdc7a9181ea44298f84494e"
+      "value": "e08045abb48995d3aeeb33fc06e897598af1a823b61958cf4860b9e2429f4f0a"
     }
   }
 }
