@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://nlnetlabs.nl/downloads/unbound/unbound-1.26.0.tar.gz": {
+    "https://nlnetlabs.nl/downloads/unbound/unbound-1.26.3.tar.gz": {
       "type": "sha256",
-      "value": "77458a7156e275c0b7b17fabcb357cb12445d95cfcb26fb9bb7d5ecba45e0b63"
+      "value": "9a5d920d9bfbfda561a9e14fad286f3d76906d037c5a152c75c895539da5df04"
     }
   }
 }
