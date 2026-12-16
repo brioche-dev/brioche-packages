@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/SPIRV-Headers": {
-      "vulkan-sdk-1.4.350.1": "ad9184e76a66b1001c29db9b0a3e87f646c64de0"
+      "vulkan-sdk-1.4.370.0": "fb1379425b16e58dcbdda7be0f8604a7f5cdce78"
     }
   }
 }
