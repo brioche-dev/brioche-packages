@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/sharkdp/bat.git": {
-      "v0.26.1": "979ba22628bc9d8171f2cffca2bd5c90c9fc0a9e"
+      "v0.27.0": "a1a7917e6bdceb8ba0563254b339935df914c9db"
     }
   }
 }
