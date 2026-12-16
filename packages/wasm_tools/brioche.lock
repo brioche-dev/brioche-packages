@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/wasm-tools/1.259.0/download": {
+    "https://crates.io/api/v1/crates/wasm-tools/1.264.0/download": {
       "type": "sha256",
-      "value": "5b08fa752345df58158a86aa48cb747e019f75609de93800f89e3b9274d8040c"
+      "value": "f7db4a720f0373203f0c037c963b969c3f64c28a498767ef413e5541d6048f2c"
     }
   }
 }
