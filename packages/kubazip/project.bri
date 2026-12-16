@@ -3,7 +3,7 @@ import cmake, { cmakeBuild } from "cmake";
 
 export const project = {
   name: "kubazip",
-  version: "0.3.15+miniz.3.1.2",
+  version: "0.3.16+miniz.3.1.2",
   repository: "https://github.com/kuba--/zip",
 };
 
