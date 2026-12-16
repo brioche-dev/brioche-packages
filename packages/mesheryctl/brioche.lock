@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/meshery/meshery.git": {
-      "v1.0.79": "4a211505859d5da6b1215d8472b2fd4bb9a407e2"
+      "v1.0.88": "a531bd5c6e20b9f816cae9c0f37f86ddefdfc26b"
     }
   }
 }
