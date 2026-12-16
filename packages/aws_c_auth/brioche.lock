@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/awslabs/aws-c-auth": {
-      "v1.0.4": "7d87eede281b4d096c6ad98d5bbdd92a8f5e9ac5"
+      "v1.2.0": "e7aab8cc40218f0cdba895c44f21b821516b8327"
     }
   }
 }
