@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/astral-sh/ruff.git": {
-      "0.17.5": "c91de8a012cb87efe279b762020a0d28dd75ddb5"
+      "0.17.7": "68ee7e86ace3143d849d0b76b1e62da668a8dc91"
     }
   }
 }
