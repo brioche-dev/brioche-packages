@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/mongodb/libmongocrypt": {
-      "1.20.0": "c51fa2eff5c93f7d07aafc3af5a653c58a1e293d"
+      "1.21.3": "e2f9b327a40e79f236576d29da9a386448bcd809"
     }
   }
 }
