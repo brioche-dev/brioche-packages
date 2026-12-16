@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/jj-vcs/jj.git": {
-      "v0.47.1": "d16ee1fc88a72c54142241b079a34bbf3b033bc0"
+      "v0.48.0": "7c41378fabc3603d72c4b77fc3ab77cc0aab1412"
     }
   }
 }
