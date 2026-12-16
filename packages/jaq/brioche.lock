@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/jaq/3.1.2/download": {
+    "https://crates.io/api/v1/crates/jaq/3.2.0/download": {
       "type": "sha256",
-      "value": "f686343ddd30a3cb6028299b080fb135480532e74b5f6628362c11fdb52f7d22"
+      "value": "6524de4a0df440def57d2dc0719d36922b3852c5455b6040daa90e2b2e67189a"
     }
   }
 }
