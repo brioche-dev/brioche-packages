@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/Martchus/cpp-utilities": {
-      "v5.37.0": "e914976d3b12fd4f1fa4235d45e5078b31c6f176"
+      "v5.38.0": "71d45dee94cb3a96b3ebbeb32d0edfdf0804b8a2"
     }
   }
 }
