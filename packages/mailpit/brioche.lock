@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/axllent/mailpit/@v/v1.30.4.zip": {
+    "https://proxy.golang.org/github.com/axllent/mailpit/@v/v1.35.1.zip": {
       "type": "sha256",
-      "value": "606628aa0aeb5892cab2f5e87149da60e3a5f98bfc7039fac8eb90f09039ce63"
+      "value": "3e07e5d0477e314ee8153952c4e331782bede79bf7010547012e075c4163da63"
     }
   }
 }
