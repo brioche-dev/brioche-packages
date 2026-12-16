@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/tristanpenman/valijson.git": {
-      "v1.1.4": "de232f2ac3798a3c8b2cc5f3b7ebf737e1c0dbd1"
+      "v1.1.5": "c3a8fdd182da94ef6b351aeb20aa3354d765319d"
     }
   }
 }
