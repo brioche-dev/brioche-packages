@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/hetznercloud/cli/@v/v1.70.1.zip": {
+    "https://proxy.golang.org/github.com/hetznercloud/cli/@v/v1.72.1.zip": {
       "type": "sha256",
-      "value": "624834bde147054682f0951220b320696b42e756f464ead9a940d2417a1de2a5"
+      "value": "089a171fa2112092144017d596a9ea42c87e002200eec53fbff6c1acc8ea5363"
     }
   }
 }
