@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/hashicorp/packer/@v/v1.16.0.info": {
+    "https://proxy.golang.org/github.com/hashicorp/packer/@v/v1.16.3.info": {
       "type": "sha256",
-      "value": "0e5cfcf9e006219090fe55bac04080de847603180e40fde4646720a66308b152"
+      "value": "9e0a6bd21f0525ced4c0e5f310680146015ec2a2640640e1a83ba39d64c9c557"
     },
-    "https://proxy.golang.org/github.com/hashicorp/packer/@v/v1.16.0.zip": {
+    "https://proxy.golang.org/github.com/hashicorp/packer/@v/v1.16.3.zip": {
       "type": "sha256",
-      "value": "99983a3acc8ffe88dd667832ca434d0649ce4962ca3af3ff3ec199d52f935e4e"
+      "value": "9dcc8116fc860d3f7c43376c5f75b81e6d698b07b7934e2c78a525abf4be5bf0"
     }
   }
 }
