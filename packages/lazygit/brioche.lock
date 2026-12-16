@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/jesseduffield/lazygit/@v/v0.66.1.info": {
+    "https://proxy.golang.org/github.com/jesseduffield/lazygit/@v/v0.68.0.info": {
       "type": "sha256",
-      "value": "c79ffddf27721785f4ae3b30649db6e6124f8c3f228c22d615a8b6efa587dbe5"
+      "value": "d67b9fde7adc9ade1ad7b9d3e0550738cc21566c36346a1fef27c6513b9be6c6"
     },
-    "https://proxy.golang.org/github.com/jesseduffield/lazygit/@v/v0.66.1.zip": {
+    "https://proxy.golang.org/github.com/jesseduffield/lazygit/@v/v0.68.0.zip": {
       "type": "sha256",
-      "value": "e8edbdab59198dcbafd3373aaae76a7f5ac980bf9a3880aaef40c1b0257701bb"
+      "value": "70c15ee248b3f2e2f6c6ac1b06adb1b74d263168d4059cccffae2932bdd5e13d"
     }
   }
 }
