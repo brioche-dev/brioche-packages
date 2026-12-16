@@ -4,7 +4,7 @@ import * as std from "std";
 
 export const project = {
   name: "lame",
-  version: "4.0",
+  version: "4.1",
 };
 
 const source = Brioche.download(
