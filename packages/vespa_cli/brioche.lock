@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/vespa-engine/vespa.git": {
-      "v8.781.11": "f43ae3433882959af93452a03edf10fae7c4a73e"
+      "v8.804.15": "fb9c0bdcd24217b598605d6f5373dc3804f0fc07"
     }
   }
 }
