@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/libgme/game-music-emu": {
-      "0.6.5": "9e23d10f9fd2a6a2f33b10912dd8dc7153258995"
+      "0.6.6": "e5088858f504c200a65b798fa9553dabff089458"
     }
   }
 }
