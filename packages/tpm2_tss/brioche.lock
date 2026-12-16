@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.0/tpm2-tss-4.2.0.tar.gz": {
+    "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.3/tpm2-tss-4.2.3.tar.gz": {
       "type": "sha256",
-      "value": "b53f0c5c8c4ce17f05701a410ca9688f725ca380c9bc4640eacd0eadb1fea124"
+      "value": "8c383fca3ccc1c37c4103ecc7b10e8bfad5663bd4968237d02e9fd8367c8dae5"
     }
   }
 }
