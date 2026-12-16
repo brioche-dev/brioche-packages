@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/mongodb/mongo-c-driver": {
-      "2.3.3": "8e4e0494ae425b5b5297bab81ea8fac8786ede78"
+      "2.6.1": "278b25d8387b3d8454098dde4f27152b81961d1e"
     }
   }
 }
