@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-readme/3.4.1/download": {
+    "https://crates.io/api/v1/crates/cargo-readme/3.4.2/download": {
       "type": "sha256",
-      "value": "027a793d3a61b011dd3ed5f7af2cda31defce99c5ce09a2ad3240f80c03aa3e3"
+      "value": "bc61bc03abacf18bd743a2c906df977cddb83e5d98775582b57441b6bae75e05"
     }
   }
 }
