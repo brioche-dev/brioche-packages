@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/fresh-editor/0.5.3/download": {
+    "https://crates.io/api/v1/crates/fresh-editor/0.5.10/download": {
       "type": "sha256",
-      "value": "ed6cc7c25566cb31d943be59294270e57b99f2e3e5627af956414a7f2d30e5bd"
+      "value": "deab55dbf6a5b194f67cd1624290c0661092070828aaba01b172ecafe45d6417"
     }
   }
 }
