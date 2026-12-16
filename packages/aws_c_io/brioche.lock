@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/awslabs/aws-c-io": {
-      "v1.1.2": "eac372568ea06c999cb26c4db996633c84b4e86d"
+      "v1.1.4": "250131216fd52930cee06f15d52463ca96d017cd"
     }
   }
 }
