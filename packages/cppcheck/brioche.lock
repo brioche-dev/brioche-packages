@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/danmar/cppcheck.git": {
-      "2.22.0": "a436ca35ed1887bee789765122b65ed2d7a7e045"
+      "2.23.0": "a49ebecab666e1a8db3341277cb72edaff372d60"
     }
   }
 }
