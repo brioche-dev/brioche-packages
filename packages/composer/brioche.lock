@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://github.com/composer/composer/releases/download/2.10.2/composer.phar": {
+    "https://github.com/composer/composer/releases/download/2.11.4/composer.phar": {
       "type": "sha256",
-      "value": "5ee7125f8a30a34d246cefdc0bc85b8a783b28f2aec968994118512350d28027"
+      "value": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de"
     }
   }
 }
