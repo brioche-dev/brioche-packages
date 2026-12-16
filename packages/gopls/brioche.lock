@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/golang.org/x/tools/gopls/@v/v0.23.0.zip": {
+    "https://proxy.golang.org/golang.org/x/tools/gopls/@v/v0.25.0.zip": {
       "type": "sha256",
-      "value": "b3bb593ef163f614e358cdb14a9feede3cad2bfc9087b8e4dca73b2fff858b74"
+      "value": "07e7a834cfa319a379f66e178a82937980c58f740154ab760e8dde905f2bd809"
     }
   }
 }
