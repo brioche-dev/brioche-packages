@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/google/keep-sorted.git": {
-      "v0.11.0": "167f8ca836e2a3639087849ce0a2f702f8835f88"
+      "v0.11.1": "d1b8264a6fc98800ba7848a806f4e95b349465fe"
     }
   }
 }
