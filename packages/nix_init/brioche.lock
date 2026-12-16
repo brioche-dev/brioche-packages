@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/nix-community/nix-init.git": {
-      "v0.3.6": "ae710ed38b7c859893e60000bb349703626f751a"
+      "v0.3.7": "532c0e11e36ee0e8d750a7babf39c1f3e2c617e3"
     },
     "https://github.com/spdx/license-list-data.git": {
       "v3.25.0": "d685a936bed3dbdd9b668c51f5e0f467ed5d1bd5"
