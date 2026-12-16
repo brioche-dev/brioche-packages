@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/yonahd/kor/@v/v0.6.9.zip": {
+    "https://proxy.golang.org/github.com/yonahd/kor/@v/v0.7.2.zip": {
       "type": "sha256",
-      "value": "65c7722b041f46b4f6b53c1f16f1d6740fed6362f2b00af1cf4b7cccc9929c5f"
+      "value": "3bbe4d63e633885cea1d9b661624159557e4a0382fbf18b15e62fb7d97eb065a"
     }
   }
 }
