@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/snyk/parlay/@v/v0.11.0.zip": {
+    "https://proxy.golang.org/github.com/snyk/parlay/@v/v0.11.1.zip": {
       "type": "sha256",
-      "value": "1fdfe374c0c7676fc68d99282ac2e403473a0dadbc16c94ca90983861420da2d"
+      "value": "d50233bf51bfe74fd145226ca034aa02819a53bc0d0597ba9b23031369494623"
     }
   }
 }
