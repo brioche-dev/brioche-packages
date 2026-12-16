@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/norwoodj/helm-docs/@v/v1.14.2.zip": {
+    "https://proxy.golang.org/github.com/norwoodj/helm-docs/@v/v1.15.1.zip": {
       "type": "sha256",
-      "value": "1a79bc10ff6163c79445ca2f327b0837eb56b21689e061e0263a264d4757ab56"
+      "value": "5563290555f746915490f92d3211c80f73c1a9fd859966515c5d8751beec78a0"
     }
   }
 }
