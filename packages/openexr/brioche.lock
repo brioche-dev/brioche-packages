@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/AcademySoftwareFoundation/openexr": {
-      "v3.4.15": "e71cdd5d30a146dcb56c5e4c576d9e9d3c45f4fb"
+      "v3.5.5": "486e238dd28ba6fed22528005b05f9f15bef0cc0"
     }
   }
 }
