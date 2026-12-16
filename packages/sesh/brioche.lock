@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/joshmedeski/sesh/v2/@v/v2.34.0.zip": {
+    "https://proxy.golang.org/github.com/joshmedeski/sesh/v2/@v/v2.38.0.zip": {
       "type": "sha256",
-      "value": "7b92c493eaccb220bf4c57d341ef051857d47282b7a1b98439353931aa1d17ef"
+      "value": "baf5bca68b050fdb5775e3ce4a2218cde212b347f33d9c4dcbc940c603cf01a0"
     }
   }
 }
