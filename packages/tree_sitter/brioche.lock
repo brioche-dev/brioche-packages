@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/tree-sitter/tree-sitter": {
-      "v0.27.0": "6070dbfefd326bd735e5683eb128cc1b57dad0c0"
+      "v0.27.3": "a1e07467b9bcfffe154936c496450ef0f7c0e80a"
     }
   }
 }
