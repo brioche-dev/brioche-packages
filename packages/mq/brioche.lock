@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/mq-run/0.9.3/download": {
+    "https://crates.io/api/v1/crates/mq-run/0.11.1/download": {
       "type": "sha256",
-      "value": "0891618700f1cbd5f47192693cd4e10fdf7e4480d3c2bdecda081736897b5d58"
+      "value": "bb44787546451e697f741764e7a7a4e0febb0d78e8c8b1043451504beb5b3c64"
     }
   }
 }
