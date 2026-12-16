@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/pulumi/pulumi.git": {
-      "v3.276.0": "a4fcfbebd8f7232544eac62176503c6923d931fd"
+      "v3.280.0": "357c057317e94837413c5f5b89f45964f5af480c"
     }
   }
 }
