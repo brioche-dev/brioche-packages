@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/rustnet-monitor/1.6.0/download": {
+    "https://crates.io/api/v1/crates/rustnet-monitor/1.8.0/download": {
       "type": "sha256",
-      "value": "7fee2cc613bac44e2c6487192986d2324af29b75884eae5e2985ca0562a8cf53"
+      "value": "0984404718c2c9cf7f74ddf7d701b6e23740783c37732b6be1ee65d161c756e8"
     }
   }
 }
