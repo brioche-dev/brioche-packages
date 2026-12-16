@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/valkey-io/valkey": {
-      "9.1.2": "7f1dffedff6de73058b2c2a389422b6ecd56c8fb"
+      "9.2.2": "c949477343c6fcdd984530d905f8b73f35951da8"
     }
   }
 }
