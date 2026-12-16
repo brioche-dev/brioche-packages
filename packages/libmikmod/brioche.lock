@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/sezero/mikmod": {
-      "libmikmod-3.3.16": "a5f5058c18a84fabf46805b5b92578933a4dbc04"
+      "libmikmod-3.3.17": "74d86be303315242a2b580d58b2b72ec6346d588"
     }
   }
 }
