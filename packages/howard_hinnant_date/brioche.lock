@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/HowardHinnant/date.git": {
-      "v3.0.4": "f94b8f36c6180be0021876c4a397a054fe50c6f2"
+      "v3.0.6": "e4b21c9cdf511d9e633bc95fc09dd8f426582fa3"
     }
   }
 }
