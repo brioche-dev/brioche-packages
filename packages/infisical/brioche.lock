@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/Infisical/cli.git": {
-      "v0.45.8": "ae79a1e913be61ab341ce3f82905eaa90077820e"
+      "v0.46.1": "3ea2a07b9c3e2076f756fe6354f36f13e6dec7ba"
     }
   }
 }
