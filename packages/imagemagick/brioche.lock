@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://download.imagemagick.org/archive/releases/ImageMagick-7.1.2-35.tar.xz": {
+    "https://download.imagemagick.org/archive/releases/ImageMagick-7.1.2-38.tar.xz": {
       "type": "sha256",
-      "value": "fce4636c81a3a4670ece47927f7ff924b94f09f8c7a92e6443579899713fd564"
+      "value": "f8d11cc29f1e5d78c4912e4cf74f442f65a8dae3b8b730fec9a26e567d8c683b"
     }
   }
 }
