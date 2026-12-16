@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-generate/0.26.0/download": {
+    "https://crates.io/api/v1/crates/cargo-generate/0.26.1/download": {
       "type": "sha256",
-      "value": "ea9ee6811226aaf7ed01ce04177606943c808177ac2fba8ebb40c17a1d8e6b14"
+      "value": "ebae3422d71c57a4deb8a87c024b46d927a9ccc96161ac3d129837e027359eda"
     }
   }
 }
