@@ -1,13 +1,13 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/helmfile/helmfile/@v/v1.8.4.info": {
+    "https://proxy.golang.org/github.com/helmfile/helmfile/@v/v1.9.0.info": {
       "type": "sha256",
-      "value": "91644800dc2b68ebee2d2961ef721d63117f5077483fb822dea7a7826cdbd6e5"
+      "value": "b4067ac71b0eca97611f8aab0071d05a3fb20638d0b949b057cbc2f4f59a27e7"
     },
-    "https://proxy.golang.org/github.com/helmfile/helmfile/@v/v1.8.4.zip": {
+    "https://proxy.golang.org/github.com/helmfile/helmfile/@v/v1.9.0.zip": {
       "type": "sha256",
-      "value": "d9835f6ce97bcd8203d3f9b0bc0d27002757ec5629e36d8ba741ee9fe1ad6cd4"
+      "value": "6c00777f4379670971d78c8deb3914dcf17c66731f2a4bd97b57bc3aee5def5b"
     }
   }
 }
