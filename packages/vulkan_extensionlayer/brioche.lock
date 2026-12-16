@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/Vulkan-ExtensionLayer": {
-      "vulkan-sdk-1.4.363.0": "38ced57f063a288ecd4f401523638b7bdb3ac9d2"
+      "vulkan-sdk-1.4.370.0": "e33542fd202affe37e9b90767ba2c79207caeb22"
     }
   }
 }
