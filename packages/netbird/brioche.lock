@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/github.com/netbirdio/netbird/@v/v0.80.0.zip": {
+    "https://proxy.golang.org/github.com/netbirdio/netbird/@v/v0.85.1.zip": {
       "type": "sha256",
-      "value": "df1ad624f7612d71c4d2e7ba358736822c64956271d7e23330d72a9328c9ca1e"
+      "value": "d1e4910182edb63f7e60355bf3201d69dfb10fceb68659c58ca1ae498ccaf0f3"
     }
   }
 }
