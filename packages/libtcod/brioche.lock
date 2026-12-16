@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/libtcod/libtcod": {
-      "2.3.2": "54638761f70b7c4b9804a2f9e1b3795bc4ea3630"
+      "2.3.4": "ef394e3637571c05af92f192b48f66d09a2cf170"
     }
   }
 }
