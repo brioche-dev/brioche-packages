@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/age-plugin-yubikey/0.5.1/download": {
+    "https://crates.io/api/v1/crates/age-plugin-yubikey/0.6.0/download": {
       "type": "sha256",
-      "value": "ba2acef0b201cfe0b3f3c5dcef63495449b3ee9f2c8ad6a32f6530231fbc9209"
+      "value": "4a94efb69f206d68430a46226a3a61138cc7e1150123cc5153c1a3c30d601b9c"
     }
   }
 }
