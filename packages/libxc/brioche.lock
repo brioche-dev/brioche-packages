@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://gitlab.com/libxc/libxc.git": {
-      "7.1.2": "f1eb21e8d6743ed5ba519b8950c1ae02c3f5acd9"
+      "7.2.1": "f5607cc42224b6bfcba61c04d938f4fbee918cc9"
     }
   }
 }
