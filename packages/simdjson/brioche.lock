@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/simdjson/simdjson.git": {
-      "v4.6.11": "f5de14f09256982933af2849beb43778bd421ca7"
+      "v5.4.1": "e1aec421bdbb6c0c177ba2c7c8ebb353faa11f5b"
     }
   }
 }
