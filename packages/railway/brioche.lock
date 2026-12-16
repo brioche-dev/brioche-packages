@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/railwayapp/5.74.0/download": {
+    "https://crates.io/api/v1/crates/railwayapp/5.89.4/download": {
       "type": "sha256",
-      "value": "f89013b56e79872ef81390adb617c53b12a3bab0c3a8be2763fe990e2b4b1c10"
+      "value": "5b0afd09a10aa8359be265495c1157fbdc3c03cd1ff3fab5964cbfaa3384051f"
     }
   }
 }
