@@ -5,7 +5,7 @@ import isoCodes from "iso_codes";
 
 export const project = {
   name: "tagparser",
-  version: "12.5.3",
+  version: "12.5.4",
   repository: "https://github.com/Martchus/tagparser",
 };
 
