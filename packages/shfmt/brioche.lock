@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://proxy.golang.org/mvdan.cc/sh/v3/@v/v3.14.1.zip": {
+    "https://proxy.golang.org/mvdan.cc/sh/v3/@v/v3.15.0.zip": {
       "type": "sha256",
-      "value": "744b518b28db4b256f88954b7f5461fe2d2822f6f5818b137887bf9713175e25"
+      "value": "5e71f180736bc811921f991f4320f5e10aad16d25cb084ebc4258055f8a508e5"
     }
   }
 }
