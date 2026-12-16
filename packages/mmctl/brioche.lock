@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/mattermost/mattermost.git": {
-      "v11.9.0": "583461af10fc9b2aef2871c722fc4376db695832"
+      "v12.2.0": "e365ec74159c51a710616bf4bd9f0563b7a9be78"
     }
   }
 }
