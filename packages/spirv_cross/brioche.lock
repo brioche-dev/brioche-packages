@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/KhronosGroup/SPIRV-Cross": {
-      "vulkan-sdk-1.4.363.0": "f11ba9f0b21ba8fc15153d50a2a1ae31ab1cf8f7"
+      "vulkan-sdk-1.4.370.0": "9386697ee5848b5244ebd39009568822a9d915bb"
     }
   }
 }
