@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/cargo-llvm-cov/0.9.1/download": {
+    "https://crates.io/api/v1/crates/cargo-llvm-cov/0.9.4/download": {
       "type": "sha256",
-      "value": "5e00647cc92940c4dd82249c480fe08fd3809767e89f056bcec46d8a7962ea5b"
+      "value": "3b3c5d7dcee217b17526b88398dd92f95ff43929bc454eaaeccfced90f86f19f"
     }
   }
 }
