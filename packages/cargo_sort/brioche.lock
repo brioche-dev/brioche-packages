@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/DevinR528/cargo-sort.git": {
-      "v2.1.4": "512b0139caa67e0ae1cd9cddf34108891e8656ac"
+      "v2.1.5": "600bf7d9a56f07d1ba7ef8b032400fae0f666261"
     }
   }
 }
