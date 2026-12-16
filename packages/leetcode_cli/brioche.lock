@@ -1,9 +1,9 @@
 {
   "dependencies": {},
   "downloads": {
-    "https://crates.io/api/v1/crates/leetcode-cli/0.5.5/download": {
+    "https://crates.io/api/v1/crates/leetcode-cli/0.5.6/download": {
       "type": "sha256",
-      "value": "c4cf1e31b207eaf3acfb428abfc191ad803fc19726616148e455a9fa62cf349b"
+      "value": "836e53995b6ae6debf095504ee7274567a205481ee1c38378d4d5c8d2cc9713b"
     }
   }
 }
