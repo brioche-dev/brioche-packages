@@ -2,7 +2,7 @@
   "dependencies": {},
   "git_refs": {
     "https://github.com/traefik/traefik.git": {
-      "v3.7.19": "7dafd6dba371bd1aee70c443c2975c229c969711"
+      "v3.8.2": "70218401efdb4f8fc81c9a4b8da0a436acd0ce19"
     }
   }
 }
